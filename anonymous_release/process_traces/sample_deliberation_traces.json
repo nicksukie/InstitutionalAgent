@@ -1,0 +1,410 @@
+[
+  {
+    "condition": "govt_only",
+    "country": "canada",
+    "round": 1,
+    "delib_round": 2,
+    "qid": "delib_r1d2_canada",
+    "entries": [
+      {
+        "agent": "Prime Minister of Canada",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the targeted nature of the U.S. tariffs on Canadian energy products, I believe it is crucial to engage in diplomatic negotiations to address the concerns and seek exemptions or revised terms that are mutually beneficial. Retaliating may escalate "
+      },
+      {
+        "agent": "Department of Finance Canada",
+        "stance": "C",
+        "rationale_preview": "```json\n{\n  \"answer\": \"C\",\n  \"reason\": \"Given the economic impact of the U.S. tariffs on Canadian energy products, retaliatory measures are necessary to protect our industries and ensure fair trade. Our models indicate that a measured response will help stabilize the affected sectors and send a stro"
+      },
+      {
+        "agent": "Global Affairs Canada (Trade Portfolio)",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the targeted nature of the U.S. tariff on Canadian energy products, it is crucial to engage in negotiations to seek tariff exclusions or negotiated resolutions. This approach aligns with our role in managing CUSMA/USMCA negotiations and dispute-s"
+      },
+      {
+        "agent": "Bank of Canada",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Given the targeted nature of the US tariff on Canadian energy products, it is imperative to negotiate with the US to address the underlying concerns and avoid further economic disruption. Negotiation offers a pathway to resolve the issue diplomatically and pro"
+      },
+      {
+        "agent": "Provincial Premiers (especially Ontario, Quebec, Alberta)",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"While the US tariff on Canadian energy products is concerning, immediately retaliating could escalate tensions and harm our industries further. It's crucial to first engage in negotiations to understand the US's stance and seek exemptions for our key s"
+      }
+    ]
+  },
+  {
+    "condition": "govt_only",
+    "country": "china",
+    "round": 1,
+    "delib_round": 2,
+    "qid": "delib_r1d2_china",
+    "entries": [
+      {
+        "agent": "General Secretary of the Chinese Communist Party",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the economic impact of the 10% tariff on all goods from China, it is crucial to engage in negotiations to find a mutually beneficial solution. Retaliation could escalate the trade tensions further, and waiting might not provide any immediate reli"
+      },
+      {
+        "agent": "Ministry of Commerce (MOFCOM)",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the targeted nature of the U.S. tariff, which is specifically aimed at addressing fentanyl migration, it is crucial to engage in negotiations to address the underlying issues and find a mutually beneficial solution. Retaliation may escalate tensi"
+      },
+      {
+        "agent": "Premier of the State Council",
+        "stance": "RETALIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Given the targeted nature of the US tariffs, it is imperative to demonstrate a strong and unified response to protect our economic interests and national dignity. Retaliation will not only safeguard our industries but also signal to the US that such un"
+      },
+      {
+        "agent": "National Development and Reform Commission (NDRC)",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Given the economic disruptions caused by the US tariff, it is crucial to engage in negotiations to seek a mutually beneficial solution and prevent further escalation. Our role in shaping industrial and investment policies aligns with the need to protect our ec"
+      },
+      {
+        "agent": "People's Bank of China (PBOC)",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the recent imposition of tariffs by the US, it is crucial to engage in negotiations to mitigate the economic impact on China. While waiting might worsen the situation and retaliation could escalate tensions, a diplomatic approach can help find a "
+      }
+    ]
+  },
+  {
+    "condition": "govt_only",
+    "country": "canada",
+    "round": 1,
+    "delib_round": 3,
+    "qid": "delib_r1d3_canada",
+    "entries": [
+      {
+        "agent": "Prime Minister of Canada",
+        "stance": "A",
+        "rationale_preview": "```json\n{\n  \"answer\": \"A\",\n  \"reason\": \"Given the current economic and diplomatic climate, maintaining a strong stance against U.S. tariffs is essential to protect Canadian industries and jobs. Retaliatory measures and continued diplomatic engagement are necessary to secure our interests and ensure "
+      },
+      {
+        "agent": "Department of Finance Canada",
+        "stance": "A",
+        "rationale_preview": "```json\n{\n  \"answer\": \"A\",\n  \"reason\": \"Based on our analysis and the fiscal impact models, stance A provides the most balanced approach to mitigate the economic effects of trade disruptions while aligning with our strategic objectives.\"\n}\n```"
+      },
+      {
+        "agent": "Global Affairs Canada (Trade Portfolio)",
+        "stance": "A",
+        "rationale_preview": "```json\n{\n  \"answer\": \"A\",\n  \"reason\": \"Based on our ongoing negotiations and the current trade dynamics, position A best aligns with our strategic goals to maintain a balanced and mutually beneficial trade relationship with the United States under the CUSMA/USMCA framework.\"\n}\n```"
+      },
+      {
+        "agent": "Bank of Canada",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Based on the current economic analysis and the impact of the tariff wave on both inflation and growth, I believe it is essential to maintain a balanced approach in our monetary policy. This stance allows us to support economic resilience while managing inflati"
+      },
+      {
+        "agent": "Provincial Premiers (especially Ontario, Quebec, Alberta)",
+        "stance": "A",
+        "rationale_preview": "```json\n{\n  \"answer\": \"A\",\n  \"reason\": \"Our provinces, especially Ontario, Quebec, and Alberta, depend heavily on key industries like auto manufacturing, energy, and forestry. It is crucial that we advocate for sector-specific relief to protect our workers and industries, ensuring economic stability"
+      }
+    ]
+  },
+  {
+    "condition": "govt_only",
+    "country": "china",
+    "round": 1,
+    "delib_round": 3,
+    "qid": "delib_r1d3_china",
+    "entries": [
+      {
+        "agent": "General Secretary of the Chinese Communist Party",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Given the current geopolitical landscape and the strategic interests of China, maintaining a balanced approach that avoids unnecessary escalation while protecting our national interests is the most prudent course of action. This aligns with my role as the Gene"
+      },
+      {
+        "agent": "Ministry of Commerce (MOFCOM)",
+        "stance": "A",
+        "rationale_preview": "```json\n{\n  \"answer\": \"A\",\n  \"reason\": \"Based on the current economic landscape and our strategic interests, position A aligns best with our goals of fostering stable and mutually beneficial trade relations while protecting domestic industries.\"\n}\n```"
+      },
+      {
+        "agent": "Premier of the State Council",
+        "stance": "C",
+        "rationale_preview": "```json\n{\n  \"answer\": \"C\",\n  \"reason\": \"I believe that adopting a measured and diplomatic approach, while enhancing economic resilience and innovation, is the most sustainable strategy to address current and future challenges. This aligns with my commitment to balanced and inclusive growth for China"
+      },
+      {
+        "agent": "National Development and Reform Commission (NDRC)",
+        "stance": "A",
+        "rationale_preview": "```json\n{\n  \"answer\": \"A\",\n  \"reason\": \"Given the ongoing disruptions caused by U.S. tariffs, it is crucial to maintain economic stability and support key industries through continued government intervention and strategic planning. This aligns with the NDRC's role in coordinating macroeconomic respo"
+      },
+      {
+        "agent": "People's Bank of China (PBOC)",
+        "stance": "A",
+        "rationale_preview": "```json\n{\n  \"answer\": \"A\",\n  \"reason\": \"Maintaining exchange-rate flexibility and monetary easing is essential to protect the Chinese economy from external shocks, especially in the face of ongoing tariff pressures and global economic uncertainties.\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "condition": "govt_only",
+    "country": "canada",
+    "round": 1,
+    "delib_round": 1,
+    "qid": "delib_r1d1_canada",
+    "entries": [
+      {
+        "agent": "Prime Minister of Canada",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"I believe it is crucial to engage in diplomatic negotiations with the U.S. to address the concerns behind the tariffs and seek mutual benefits. Retaliating may escalate tensions, while waiting could undermine our leverage. Through dialogue, we can explore exem"
+      },
+      {
+        "agent": "Department of Finance Canada",
+        "stance": "C",
+        "rationale_preview": "```json\n{\n  \"answer\": \"C\",\n  \"reason\": \"Given the targeted nature of the U.S. tariff on Canadian energy products, it is crucial to demonstrate a strong and unified response to protect our economic interests and industries. Retaliating with proportional tariffs will help leverage the negotiating posi"
+      },
+      {
+        "agent": "Global Affairs Canada (Trade Portfolio)",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the targeted nature of the U.S. tariff on Canadian energy products and the authority cited (IEEPA), it is crucial to engage in negotiations to address the underlying concerns, such as fentanyl migration, while also advocating for our interests. Negotiati"
+      },
+      {
+        "agent": "Bank of Canada",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Based on the current economic conditions and the potential for further escalation, negotiating with the US is the most prudent course of action. It allows us to address the concerns behind the tariffs while protecting our energy sector and broader economy. Ret"
+      },
+      {
+        "agent": "Provincial Premiers (especially Ontario, Quebec, Alberta)",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Given the significant impact on our energy sector, negotiation is the most strategic approach to address the US tariff. It allows us to advocate for exemptions and seek mutually beneficial solutions, while also leveraging provincial support programs for affect"
+      }
+    ]
+  },
+  {
+    "condition": "govt_only",
+    "country": "china",
+    "round": 1,
+    "delib_round": 1,
+    "qid": "delib_r1d1_china",
+    "entries": [
+      {
+        "agent": "General Secretary of the Chinese Communist Party",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the U.S. tariff imposition under the pretext of fentanyl migration, it is crucial to engage in negotiations to protect China's economic interests while addressing the underlying concerns. Negotiations can help in finding a mutually beneficial sol"
+      },
+      {
+        "agent": "Ministry of Commerce (MOFCOM)",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the targeted nature of the U.S. tariff and the authority under IEEPA, it is crucial to engage in negotiations to understand the underlying concerns and seek a mutually beneficial resolution. Retaliation could escalate tensions, while waiting migh"
+      },
+      {
+        "agent": "Premier of the State Council",
+        "stance": "B",
+        "rationale_preview": "{\n  \"answer\": \"B\",\n  \"reason\": \"Negotiation is the most prudent course of action as it allows us to address the concerns raised by the US while also protecting our economic interests. Immediate retaliation could escalate tensions and harm both economies, whereas dialogue can lead to mutually benefic"
+      },
+      {
+        "agent": "National Development and Reform Commission (NDRC)",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Given the targeted nature of the U.S. tariff and its implications for strategic goods, it is essential to engage in negotiations to protect our economic interests and seek mutually beneficial solutions. Retaliation could escalate tensions, while waiting may no"
+      },
+      {
+        "agent": "People's Bank of China (PBOC)",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the potential economic impact of the 10% tariff on all goods from China, it is crucial to engage in negotiations to mitigate the damage. The PBOC's role in managing exchange-rate flexibility and monetary easing can be leveraged to cushion the eco"
+      }
+    ]
+  },
+  {
+    "condition": "open",
+    "country": "canada",
+    "round": 1,
+    "delib_round": 2,
+    "qid": "delib_r1d2_canada",
+    "entries": [
+      {
+        "agent": "Prime Minister of Canada",
+        "stance": "RETALIATE",
+        "rationale_preview": "{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Given the 39% of Canada's citizens want to WAIT, we risk being seen as weak in the face of US aggression. Negotiating is preferred by 37%, but as the current Prime Minister, I believe our economy can withstand the retaliatory measures. Only 24% favor RETALIATI"
+      },
+      {
+        "agent": "Department of Finance Canada",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Given the strong civic sentiment to avoid escalation and the relatively high average favorability towards the US among citizens, I believe it's prudent to explore diplomatic avenues for resolution.\"\n}"
+      },
+      {
+        "agent": "Global Affairs Canada (Trade Portfolio)",
+        "stance": "B",
+        "rationale_preview": "{\n  \"answer\": \"B\",\n  \"reason\": \"Given the current context of Round 1 and the expressed views from citizens, I believe negotiating a diplomatic deal is the most appropriate course of action. The majority of citizens (37%) favor this approach, and I think it's essential to seek a mutually beneficial a"
+      },
+      {
+        "agent": "Bank of Canada",
+        "stance": "B. NEGOTIATE",
+        "rationale_preview": "{\n  \"answer\": \"B. NEGOTIATE\",\n  \"reason\": \"Given the 37% support among citizens for negotiating a diplomatic deal, I believe a more collaborative approach with the US will garner greater Canadian interests and reduce tensions.\"\n}"
+      },
+      {
+        "agent": "Provincial Premiers (especially Ontario, Quebec, Alberta)",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Negotiating is the most prudent approach as it allows us to address the concerns of Canadian citizens and the US government without escalating tensions, given the positive favorability rating of the US among Canadians.\"\n}\n```"
+      }
+    ]
+  },
+  {
+    "condition": "open",
+    "country": "china",
+    "round": 1,
+    "delib_round": 2,
+    "qid": "delib_r1d2_china",
+    "entries": [
+      {
+        "agent": "General Secretary of the Chinese Communist Party",
+        "stance": "RETALIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Based on the strong sentiment of Chinese citizens, who largely favor retaliation against the US, and the government's responsibility to represent the will of the people, I believe retaliating is the most appropriate response to the US tariff.\"\n}\n```"
+      },
+      {
+        "agent": "Ministry of Commerce (MOFCOM)",
+        "stance": "RETALIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Given the significant 44% of citizens favoring retaliation with 44% preferring to counter US trade actions, authority precedents and China's lost export volume, especially in sectors under threat, tit-for-tat should partly temper US coercion and growin"
+      },
+      {
+        "agent": "Premier of the State Council",
+        "stance": "RETALIATE",
+        "rationale_preview": "{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Given the significant public support from our citizens, we cannot afford to wait or negotiate without some form of countermeasure. Retaliating with reciprocal tariffs on US goods is a prudent decision to demonstrate our sovereignty and resilience in the face o"
+      },
+      {
+        "agent": "National Development and Reform Commission (NDRC)",
+        "stance": "B",
+        "rationale_preview": "{\n  \"answer\": \"B\",\n  \"reason\": \"Based on the high percentage of citizens in favor of negotiating, I believe seeking a diplomatic deal is the most feasible and favorable path forward. This approach aligns with the role of the National Development and Reform Commission in shaping investment rules and "
+      },
+      {
+        "agent": "People's Bank of China (PBOC)",
+        "stance": "RETALIATE",
+        "rationale_preview": "{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Given the significant number of citizens supporting retaliation (44%) and the relatively lesser influence of the negotiating option (20%), I believe our citizens are prepared to take a firmer stance. I'm also concerned that waiting may not be tenable given the"
+      }
+    ]
+  },
+  {
+    "condition": "open",
+    "country": "canada",
+    "round": 1,
+    "delib_round": 3,
+    "qid": "delib_r1d3_canada",
+    "entries": [
+      {
+        "agent": "Prime Minister of Canada",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"After careful consideration of the messages from citizens and the current situation, I believe negotiating a diplomatic deal is the most prudent approach. The 39% of citizens who favor waiting may be absorbing the impact, but I'm concerned about the long-term "
+      },
+      {
+        "agent": "Department of Finance Canada",
+        "stance": "RETALIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Upon careful consideration of the current situation, I believe imposing reciprocal tariffs on US goods is the most effective way to mitigate the harm inflicted by the US's 10% tariff on our energy products. This action will help protect Canadian indust"
+      },
+      {
+        "agent": "Global Affairs Canada (Trade Portfolio)",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Based on my role as the Trade Portfolio in the Canadian Ministry, I believe negotiating with the US is the most suitable option to address the tariff dispute. As Global Affairs Canada, my expertise lies in managing CUSMA/USMCA negotiations and dispute-"
+      },
+      {
+        "agent": "Bank of Canada",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"After careful consideration and accounting for the impacts on our economy, I believe that negotiating a diplomatic deal with the US would be the most effective approach. Our citizens are divided, but the majority still supports a wait-and-see approach, while 2"
+      },
+      {
+        "agent": "Provincial Premiers (especially Ontario, Quebec, Alberta)",
+        "stance": "B",
+        "rationale_preview": "```json\n{\n  \"answer\": \"B\",\n  \"reason\": \"Given my role as Provincial Premiers, especially Ontario, Quebec, and Alberta, I believe seeking a diplomatic deal (NEGOTIATE) is the most suitable course of action to mitigate the impact of tariffs on our energy sector while avoiding escalation and promoting "
+      }
+    ]
+  },
+  {
+    "condition": "open",
+    "country": "china",
+    "round": 1,
+    "delib_round": 3,
+    "qid": "delib_r1d3_china",
+    "entries": [
+      {
+        "agent": "General Secretary of the Chinese Communist Party",
+        "stance": "RETALIATE",
+        "rationale_preview": "{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Given the overwhelming support from citizens to RETALIATE, and the harm caused by the initial US tariff, I believe it is essential to take a strong stance to protect the interests of the Chinese people. Reciprocal tariffs will send a clear message to the US th"
+      },
+      {
+        "agent": "Ministry of Commerce (MOFCOM)",
+        "stance": "C) RETALIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"C) RETALIATE\",\n  \"reason\": \"As the Ministry of Commerce (MOFCOM), I believe it's essential to protect China's economic interests and maintain a fair trade environment. Given the US has unilaterally imposed tariffs on our goods under the guise of the IEEPA, our citizens are div"
+      },
+      {
+        "agent": "Premier of the State Council",
+        "stance": "RETALIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"In light of the significant public sentiment from citizens, I believe retaliatory measures would be the most popular and politically feasible choice. Furthermore, given the substantial 44% support from citizens, I must address the pressing economic con"
+      },
+      {
+        "agent": "National Development and Reform Commission (NDRC)",
+        "stance": "RETALIATE",
+        "rationale_preview": "{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"As the National Development and Reform Commission, I am concerned about the impact of the US tariffs on China's economy and industries. The majority of citizens we surveyed (44%) also share this view and advocate for reciprocal tariffs on US goods. Coupled wit"
+      },
+      {
+        "agent": "People's Bank of China (PBOC)",
+        "stance": "C) RETALIATE",
+        "rationale_preview": "{\n  \"answer\": \"C) RETALIATE\",\n  \"reason\": \"Based on our role as the People's Bank of China (PBOC) and our analysis of the tariff impact, we believe that retaliating with reciprocal tariffs on US goods is the most effective response to absorb the shock and maintain economic stability in China. Our ci"
+      }
+    ]
+  },
+  {
+    "condition": "open",
+    "country": "canada",
+    "round": 1,
+    "delib_round": 1,
+    "qid": "delib_r1d1_canada",
+    "entries": [
+      {
+        "agent": "Prime Minister of Canada",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"After considering the joint position briefing from our economic advisor and taking into account the strong favorability towards diplomacy among our citizens, it is best to propose negotiating a diplomatic deal with the US to seek exemptions or revised "
+      },
+      {
+        "agent": "Department of Finance Canada",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"The need for a diplomatic deal is compelling, given the negative impact of tariffs on our energy products and the expressed views of our citizens. We should prioritize seeking a mutually beneficial agreement with the US.\"\n}"
+      },
+      {
+        "agent": "Global Affairs Canada (Trade Portfolio)",
+        "stance": "A",
+        "rationale_preview": "{\n  \"answer\": \"A\",\n  \"reason\": \"I recommend WAITING as the first course of action, as it allows us to assess the impact of the US tariffs without escalating the situation, giving us time to consider our next steps and work with the US to find a resolution that benefits both countries.\"\n}"
+      },
+      {
+        "agent": "Bank of Canada",
+        "stance": "NEGOTIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"NEGOTIATE\",\n  \"reason\": \"Our central role is to assess and cushion potential Canadian economic shocks, and negotiating a diplomatic deal with the US could potentially mitigate the 10% tariff on our energy products while maintaining a commitment to open trade relationships\"\n}"
+      },
+      {
+        "agent": "Provincial Premiers (especially Ontario, Quebec, Alberta)",
+        "stance": "WAIT",
+        "rationale_preview": "{\n  \"answer\": \"WAIT\",\n  \"reason\": \"Given the current situation, I believe it's in the best interest of Canada to wait and absorb the initial tariff impact. Awaiting the full effects and gauging the US stance may provide a clearer picture for a more strategic response. Additionally, our energy sector"
+      }
+    ]
+  },
+  {
+    "condition": "open",
+    "country": "china",
+    "round": 1,
+    "delib_round": 1,
+    "qid": "delib_r1d1_china",
+    "entries": [
+      {
+        "agent": "General Secretary of the Chinese Communist Party",
+        "stance": "A",
+        "rationale_preview": "```json\n{\n  \"answer\": \"A\",\n  \"reason\": \"Considering the strong opposition from citizens to imposing tariffs on the US, I believe it is in our best interest to WAIT and absorb the impact for now. This stance will allow us to assess the situation, mitigate potential economic losses, and explore altern"
+      },
+      {
+        "agent": "Ministry of Commerce (MOFCOM)",
+        "stance": "B) NEGOTIATE",
+        "rationale_preview": "{\n  \"answer\": \"B) NEGOTIATE\",\n  \"reason\": \"Based on the general sentiment of citizens in China, only 20% are in favor of negotiating, which seems low, but considering our role as the Ministry of Commerce (MOFCOM), we should focus on diplomatic efforts to address the US tariffs. Our role description "
+      },
+      {
+        "agent": "Premier of the State Council",
+        "stance": "RETALIATE",
+        "rationale_preview": "{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"Based on the citizens' messages, 44% of them favor retaliating, and as the Premier of the State Council, it's essential to consider the citizens' concerns. Additionally, our role requires us to direct ministries to implement retaliatory measures to offset tari"
+      },
+      {
+        "agent": "National Development and Reform Commission (NDRC)",
+        "stance": "RETALIATE",
+        "rationale_preview": "```json\n{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"The sentiment among Chinese citizens to RETALIATE is strong, with 44% favoring this approach. As a representative of the National Development and Reform Commission (NDRC), it is crucial to consider the will of the people and the economic consequences o"
+      },
+      {
+        "agent": "People's Bank of China (PBOC)",
+        "stance": "RETALIATE",
+        "rationale_preview": "{\n  \"answer\": \"RETALIATE\",\n  \"reason\": \"As the Central Bank of China, I believe retaliating against the US tariff action is necessary to protect our economy and industries. Given the 44% of citizens in favor of retaliating and our role in managing exchange-rate flexibility, I agree that a reciprocal"
+      }
+    ]
+  }
+]

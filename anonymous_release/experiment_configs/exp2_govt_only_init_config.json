@@ -1,0 +1,496 @@
+{
+  "env_modules": [
+    {
+      "module_type": "EventSpace",
+      "kwargs": {}
+    },
+    {
+      "module_type": "GlobalInformationEnv",
+      "kwargs": {}
+    },
+    {
+      "module_type": "SimpleSocialSpace",
+      "kwargs": {
+        "agent_id_name_pairs": [
+          [
+            1,
+            "Prime Minister of Canada"
+          ],
+          [
+            2,
+            "Department of Finance Canada"
+          ],
+          [
+            3,
+            "Global Affairs Canada (Trade Portfolio)"
+          ],
+          [
+            4,
+            "Bank of Canada"
+          ],
+          [
+            5,
+            "Provincial Premiers (especially Ontario, Quebec, Alberta)"
+          ],
+          [
+            6,
+            "General Secretary of the Chinese Communist Party"
+          ],
+          [
+            7,
+            "Ministry of Commerce (MOFCOM)"
+          ],
+          [
+            8,
+            "Premier of the State Council"
+          ],
+          [
+            9,
+            "National Development and Reform Commission (NDRC)"
+          ],
+          [
+            10,
+            "People's Bank of China (PBOC)"
+          ],
+          [
+            11,
+            "President of the United Mexican States"
+          ],
+          [
+            12,
+            "Secretaría de Economía"
+          ],
+          [
+            13,
+            "Office of the Chief Trade Negotiator (OCEN)"
+          ],
+          [
+            14,
+            "Secretaría de Hacienda y Crédito Público (SHCP)"
+          ],
+          [
+            15,
+            "Banco de México (Banxico)"
+          ],
+          [
+            16,
+            "President of the Federative Republic of Brazil"
+          ],
+          [
+            17,
+            "Ministry of Foreign Affairs (Itamaraty)"
+          ],
+          [
+            18,
+            "Ministry of Development, Industry, Commerce and Services (MDIC)"
+          ],
+          [
+            19,
+            "Ministry of Finance"
+          ],
+          [
+            20,
+            "Central Bank of Brazil (BCB)"
+          ],
+          [
+            21,
+            "European Commission (DG Trade) — Germany's primary tariff response channel"
+          ],
+          [
+            22,
+            "Federal Chancellor"
+          ],
+          [
+            23,
+            "Federal Ministry for Economic Affairs and Climate Action"
+          ],
+          [
+            24,
+            "Federal Ministry of Finance"
+          ],
+          [
+            25,
+            "Bundesrat"
+          ]
+        ]
+      }
+    }
+  ],
+  "agents": [
+    {
+      "agent_id": 1,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 1,
+        "profile": {
+          "name": "Prime Minister of Canada",
+          "country": "Canada",
+          "role_title": "Prime Minister of Canada",
+          "role_type": "Head of Government",
+          "role_description": "The Prime Minister directs Canada's top-level response to U.S. tariffs, authorizing retaliatory surtax lists under the Customs Tariff Act and personally engaging the U.S. President in diplomatic efforts to secure exemptions or negotiate revised terms.",
+          "rank": 1
+        }
+      }
+    },
+    {
+      "agent_id": 2,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 2,
+        "profile": {
+          "name": "Department of Finance Canada",
+          "country": "Canada",
+          "role_title": "Department of Finance Canada",
+          "role_type": "Ministry of Finance",
+          "role_description": "Finance Canada drafts Orders-in-Council implementing retaliatory tariffs, models the fiscal impact of trade disruptions, and coordinates the federal government's economic stabilization measures for industries hit hardest by U.S. duties.",
+          "rank": 2
+        }
+      }
+    },
+    {
+      "agent_id": 3,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 3,
+        "profile": {
+          "name": "Global Affairs Canada (Trade Portfolio)",
+          "country": "Canada",
+          "role_title": "Global Affairs Canada (Trade Portfolio)",
+          "role_type": "Ministry of Trade",
+          "role_description": "Global Affairs Canada manages CUSMA/USMCA negotiations and dispute-settlement filings, and leads diplomatic engagement with U.S. counterparts to seek tariff exclusions or negotiated resolutions to bilateral trade tensions.",
+          "rank": 3
+        }
+      }
+    },
+    {
+      "agent_id": 4,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 4,
+        "profile": {
+          "name": "Bank of Canada",
+          "country": "Canada",
+          "role_title": "Bank of Canada",
+          "role_type": "Central Bank",
+          "role_description": "The Bank of Canada assesses tariff-driven inflation and growth risks in its monetary policy decisions, adjusting interest rates to cushion the Canadian economy from the demand and supply-chain shocks caused by the Trump tariff wave.",
+          "rank": 4
+        }
+      }
+    },
+    {
+      "agent_id": 5,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 5,
+        "profile": {
+          "name": "Provincial Premiers (especially Ontario, Quebec, Alberta)",
+          "country": "Canada",
+          "role_title": "Provincial Premiers (especially Ontario, Quebec, Alberta)",
+          "role_type": "Provincial Governments",
+          "role_description": "Provincial Premiers advocate for sector-specific relief—particularly for auto manufacturing, energy, and forestry—pressuring the federal government to pursue exemptions and deploying provincial support programs for affected workers and industries.",
+          "rank": 5
+        }
+      }
+    },
+    {
+      "agent_id": 6,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 6,
+        "profile": {
+          "name": "General Secretary of the Chinese Communist Party",
+          "country": "China",
+          "role_title": "General Secretary of the Chinese Communist Party",
+          "role_type": "Paramount Leader / Party General Secretary",
+          "role_description": "As China's paramount leader, the General Secretary makes the ultimate strategic decisions on whether to escalate, negotiate, or absorb the economic costs of U.S. tariffs, setting the political red lines that define China's retaliatory posture.",
+          "rank": 1
+        }
+      }
+    },
+    {
+      "agent_id": 7,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 7,
+        "profile": {
+          "name": "Ministry of Commerce (MOFCOM)",
+          "country": "China",
+          "role_title": "Ministry of Commerce (MOFCOM)",
+          "role_type": "Ministry of Commerce",
+          "role_description": "MOFCOM administers China's retaliatory tariff schedules, initiates WTO dispute filings, manages export controls, and conducts formal trade negotiations with U.S. counterparts, serving as the primary legislative and regulatory implementer of trade policy.",
+          "rank": 2
+        }
+      }
+    },
+    {
+      "agent_id": 8,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 8,
+        "profile": {
+          "name": "Premier of the State Council",
+          "country": "China",
+          "role_title": "Premier of the State Council",
+          "role_type": "Head of Government",
+          "role_description": "The Premier oversees day-to-day economic governance, directing ministries to implement retaliatory measures and stimulus packages to offset tariff impacts, and chairs State Council deliberations on trade response legislation.",
+          "rank": 3
+        }
+      }
+    },
+    {
+      "agent_id": 9,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 9,
+        "profile": {
+          "name": "National Development and Reform Commission (NDRC)",
+          "country": "China",
+          "role_title": "National Development and Reform Commission (NDRC)",
+          "role_type": "State Planning Commission",
+          "role_description": "The NDRC coordinates macroeconomic planning responses to tariff-induced supply-chain disruptions, approves industrial support policies, and shapes investment rules that redirect economic activity away from U.S.-tariffed sectors.",
+          "rank": 4
+        }
+      }
+    },
+    {
+      "agent_id": 10,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 10,
+        "profile": {
+          "name": "People's Bank of China (PBOC)",
+          "country": "China",
+          "role_title": "People's Bank of China (PBOC)",
+          "role_type": "Central Bank",
+          "role_description": "The PBOC manages exchange-rate flexibility and monetary easing to cushion the Chinese economy from tariff-driven export shocks, and administers capital controls that intersect with trade-finance flows under the tariff regime.",
+          "rank": 5
+        }
+      }
+    },
+    {
+      "agent_id": 11,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 11,
+        "profile": {
+          "name": "President of the United Mexican States",
+          "country": "Mexico",
+          "role_title": "President of the United Mexican States",
+          "role_type": "Head of Government",
+          "role_description": "As head of state and government, the President sets the overarching trade policy stance and has executive authority to authorize retaliatory tariffs or negotiate bilateral accommodations with the United States in response to Trump-era tariff measures.",
+          "rank": 1
+        }
+      }
+    },
+    {
+      "agent_id": 12,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 12,
+        "profile": {
+          "name": "Secretaría de Economía",
+          "country": "Mexico",
+          "role_title": "Secretaría de Economía",
+          "role_type": "Ministry of Economy",
+          "role_description": "The Ministry of Economy drafts and implements trade legislation, administers USMCA compliance, and coordinates Mexico's defensive tariff schedules and retaliatory measures in response to U.S. steel, aluminum, and sectoral tariffs.",
+          "rank": 2
+        }
+      }
+    },
+    {
+      "agent_id": 13,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 13,
+        "profile": {
+          "name": "Office of the Chief Trade Negotiator (OCEN)",
+          "country": "Mexico",
+          "role_title": "Office of the Chief Trade Negotiator (OCEN)",
+          "role_type": "Trade Negotiation Office",
+          "role_description": "OCEN leads Mexico's formal trade negotiations with Washington, serving as the primary interlocutor for USMCA review talks and bilateral consultations aimed at resolving or mitigating Trump tariff impositions.",
+          "rank": 3
+        }
+      }
+    },
+    {
+      "agent_id": 14,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 14,
+        "profile": {
+          "name": "Secretaría de Hacienda y Crédito Público (SHCP)",
+          "country": "Mexico",
+          "role_title": "Secretaría de Hacienda y Crédito Público (SHCP)",
+          "role_type": "Ministry of Finance",
+          "role_description": "The Finance Ministry manages fiscal policy responses to tariff-induced economic shocks, coordinates with the central bank on currency stability, and oversees the budgetary implications of any retaliatory or compensatory trade measures.",
+          "rank": 4
+        }
+      }
+    },
+    {
+      "agent_id": 15,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 15,
+        "profile": {
+          "name": "Banco de México (Banxico)",
+          "country": "Mexico",
+          "role_title": "Banco de México (Banxico)",
+          "role_type": "Central Bank",
+          "role_description": "Banxico operates as the independent central bank, adjusting monetary policy and managing exchange-rate pressures that arise from tariff-driven trade disruptions and capital-flow volatility linked to the Trump tariff uncertainty.",
+          "rank": 5
+        }
+      }
+    },
+    {
+      "agent_id": 16,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 16,
+        "profile": {
+          "name": "President of the Federative Republic of Brazil",
+          "country": "Brazil",
+          "role_title": "President of the Federative Republic of Brazil",
+          "role_type": "Head of State / Government",
+          "role_description": "The President sets Brazil's strategic trade posture, deciding whether to negotiate bilateral accommodations with Washington or file WTO challenges, and authorizes executive decrees adjusting import tariffs on U.S. goods as retaliatory or bargaining measures.",
+          "rank": 1
+        }
+      }
+    },
+    {
+      "agent_id": 17,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 17,
+        "profile": {
+          "name": "Ministry of Foreign Affairs (Itamaraty)",
+          "country": "Brazil",
+          "role_title": "Ministry of Foreign Affairs (Itamaraty)",
+          "role_type": "Ministry of Foreign Affairs",
+          "role_description": "Itamaraty conducts Brazil's formal trade diplomacy, leading WTO dispute-settlement filings and bilateral negotiations with U.S. counterparts, particularly on steel and agricultural tariffs that directly affect Brazil's export-oriented commodity sectors.",
+          "rank": 2
+        }
+      }
+    },
+    {
+      "agent_id": 18,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 18,
+        "profile": {
+          "name": "Ministry of Development, Industry, Commerce and Services (MDIC)",
+          "country": "Brazil",
+          "role_title": "Ministry of Development, Industry, Commerce and Services (MDIC)",
+          "role_type": "Ministry of Development, Industry and Trade",
+          "role_description": "MDIC formulates Brazil's trade and industrial policy responses to the Trump tariff wave, manages export-promotion programs, and drafts legislative proposals to offset the competitive impact on Brazilian manufacturers and agricultural exporters.",
+          "rank": 3
+        }
+      }
+    },
+    {
+      "agent_id": 19,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 19,
+        "profile": {
+          "name": "Ministry of Finance",
+          "country": "Brazil",
+          "role_title": "Ministry of Finance",
+          "role_type": "Ministry of Finance",
+          "role_description": "The Finance Ministry manages Brazil's fiscal response to tariff-induced economic shocks, adjusts import duty schedules, and coordinates economic stabilization measures for industries affected by reduced U.S. market access.",
+          "rank": 4
+        }
+      }
+    },
+    {
+      "agent_id": 20,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 20,
+        "profile": {
+          "name": "Central Bank of Brazil (BCB)",
+          "country": "Brazil",
+          "role_title": "Central Bank of Brazil (BCB)",
+          "role_type": "Central Bank",
+          "role_description": "The BCB monitors and responds to real exchange-rate volatility driven by tariff-related commodity price swings and capital-flow shifts, using monetary policy tools to maintain inflation targets and financial stability.",
+          "rank": 5
+        }
+      }
+    },
+    {
+      "agent_id": 21,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 21,
+        "profile": {
+          "name": "European Commission (DG Trade) — Germany's primary tariff response channel",
+          "country": "Germany",
+          "role_title": "European Commission (DG Trade) — Germany's primary tariff response channel",
+          "role_type": "Supranational Trade Authority (EU)",
+          "role_description": "Because EU trade policy is an exclusive Union competence, DG Trade acts on behalf of Germany and all member states—filing WTO cases, negotiating with Washington, and implementing EU-wide retaliatory tariff lists targeting U.S. goods in response to steel, aluminum, and sectoral duties.",
+          "rank": 1
+        }
+      }
+    },
+    {
+      "agent_id": 22,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 22,
+        "profile": {
+          "name": "Federal Chancellor",
+          "country": "Germany",
+          "role_title": "Federal Chancellor",
+          "role_type": "Head of Government",
+          "role_description": "The Federal Chancellor coordinates Germany's position within EU Council deliberations on trade retaliation, engages the U.S. President bilaterally to press for exemptions, and aligns domestic industrial policy with the EU's collective tariff response.",
+          "rank": 2
+        }
+      }
+    },
+    {
+      "agent_id": 23,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 23,
+        "profile": {
+          "name": "Federal Ministry for Economic Affairs and Climate Action",
+          "country": "Germany",
+          "role_title": "Federal Ministry for Economic Affairs and Climate Action",
+          "role_type": "Ministry of Economy and Climate",
+          "role_description": "This ministry shapes Germany's input into EU trade strategy, implements domestic support measures for export-dependent industries affected by U.S. tariffs, and drafts national economic legislation complementing the EU response.",
+          "rank": 3
+        }
+      }
+    },
+    {
+      "agent_id": 24,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 24,
+        "profile": {
+          "name": "Federal Ministry of Finance",
+          "country": "Germany",
+          "role_title": "Federal Ministry of Finance",
+          "role_type": "Ministry of Finance",
+          "role_description": "The Finance Ministry manages the fiscal consequences of tariff-related economic slowdowns, coordinates European Stability Mechanism considerations, and provides budgetary support for industries adversely affected by the Trump tariff wave.",
+          "rank": 4
+        }
+      }
+    },
+    {
+      "agent_id": 25,
+      "agent_type": "InstitutionalGovernmentAgent",
+      "kwargs": {
+        "id": 25,
+        "profile": {
+          "name": "Bundesrat",
+          "country": "Germany",
+          "role_title": "Bundesrat",
+          "role_type": "Legislature (Upper House / Federal States)",
+          "role_description": "The Bundesrat, representing Germany's sixteen Länder, must approve federal legislation with interstate implications; its consent is required for any domestic economic-adjustment laws enacted to complement the EU's tariff response.",
+          "rank": 5
+        }
+      }
+    }
+  ]
+}

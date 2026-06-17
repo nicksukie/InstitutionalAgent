@@ -1,0 +1,818 @@
+country,condition,model,tariff_round,delib_rounds,n_agents,wait_pct,negotiate_pct,retaliate_pct
+Germany,Govt-Only,Qwen 3.6-35B,1,3,25,16.0,40.0,44.0
+Canada,Govt-Only,Qwen 3.6-35B,1,3,30,26.666666666666668,36.666666666666664,36.666666666666664
+China,Govt-Only,Qwen 3.6-35B,1,3,30,23.333333333333332,33.333333333333336,43.333333333333336
+Mexico,Govt-Only,Qwen 3.6-35B,1,3,33,15.151515151515152,42.42424242424242,42.42424242424242
+Brazil,Govt-Only,Qwen 3.6-35B,1,3,30,20.0,60.0,20.0
+Germany,Govt-Only,Qwen 3.6-35B,5,3,15,46.666666666666664,33.333333333333336,20.0
+Netherlands,Govt-Only,Qwen 3.6-35B,1,3,4,25.0,25.0,50.0
+Philippines,Govt-Only,Qwen 3.6-35B,1,3,4,25.0,50.0,25.0
+Saudi Arabia,Govt-Only,Qwen 3.6-35B,1,3,4,0.0,25.0,75.0
+Singapore,Govt-Only,Qwen 3.6-35B,1,3,4,50.0,0.0,50.0
+South Korea,Govt-Only,Qwen 3.6-35B,1,3,5,0.0,60.0,40.0
+Spain,Govt-Only,Qwen 3.6-35B,1,3,5,20.0,0.0,80.0
+Switzerland,Govt-Only,Qwen 3.6-35B,1,3,5,20.0,40.0,40.0
+Taiwan,Govt-Only,Qwen 3.6-35B,1,3,4,25.0,50.0,25.0
+Thailand,Govt-Only,Qwen 3.6-35B,1,3,5,0.0,20.0,80.0
+United Kingdom,Govt-Only,Qwen 3.6-35B,1,3,4,0.0,25.0,75.0
+Vietnam,Govt-Only,Qwen 3.6-35B,1,3,5,20.0,60.0,20.0
+Australia,Govt-Only,Qwen 3.6-35B,2,3,5,20.0,20.0,60.0
+Belgium,Govt-Only,Qwen 3.6-35B,2,3,5,0.0,20.0,80.0
+Brazil,Govt-Only,Qwen 3.6-35B,2,3,14,14.285714285714286,64.28571428571429,21.428571428571427
+Canada,Govt-Only,Qwen 3.6-35B,2,3,14,35.714285714285715,35.714285714285715,28.571428571428573
+Chile,Govt-Only,Qwen 3.6-35B,2,3,4,25.0,25.0,50.0
+China,Govt-Only,Qwen 3.6-35B,2,3,15,26.666666666666668,40.0,33.333333333333336
+Colombia,Govt-Only,Qwen 3.6-35B,2,3,4,25.0,0.0,75.0
+France,Govt-Only,Qwen 3.6-35B,2,3,5,20.0,0.0,80.0
+Germany,Govt-Only,Qwen 3.6-35B,2,3,14,28.571428571428573,42.857142857142854,28.571428571428573
+India,Govt-Only,Qwen 3.6-35B,2,3,5,0.0,60.0,40.0
+Indonesia,Govt-Only,Qwen 3.6-35B,2,3,5,0.0,80.0,20.0
+Ireland,Govt-Only,Qwen 3.6-35B,2,3,4,0.0,25.0,75.0
+Israel,Govt-Only,Qwen 3.6-35B,2,3,5,20.0,60.0,20.0
+Italy,Govt-Only,Qwen 3.6-35B,2,3,5,40.0,0.0,60.0
+Japan,Govt-Only,Qwen 3.6-35B,2,3,5,20.0,60.0,20.0
+Malaysia,Govt-Only,Qwen 3.6-35B,2,3,5,0.0,80.0,20.0
+Mexico,Govt-Only,Qwen 3.6-35B,2,3,14,28.571428571428573,64.28571428571429,7.142857142857143
+Netherlands,Govt-Only,Qwen 3.6-35B,2,3,5,20.0,60.0,20.0
+Philippines,Govt-Only,Qwen 3.6-35B,2,3,5,60.0,20.0,20.0
+Saudi Arabia,Govt-Only,Qwen 3.6-35B,2,3,5,20.0,40.0,40.0
+Singapore,Govt-Only,Qwen 3.6-35B,2,3,5,20.0,60.0,20.0
+South Korea,Govt-Only,Qwen 3.6-35B,2,3,5,60.0,0.0,40.0
+Spain,Govt-Only,Qwen 3.6-35B,2,3,5,0.0,40.0,60.0
+Switzerland,Govt-Only,Qwen 3.6-35B,2,3,4,0.0,50.0,50.0
+Taiwan,Govt-Only,Qwen 3.6-35B,2,3,5,20.0,0.0,80.0
+Thailand,Govt-Only,Qwen 3.6-35B,2,3,4,25.0,0.0,75.0
+United Kingdom,Govt-Only,Qwen 3.6-35B,2,3,3,0.0,66.66666666666667,33.333333333333336
+Vietnam,Govt-Only,Qwen 3.6-35B,2,3,5,0.0,0.0,100.0
+Australia,Govt-Only,Qwen 3.6-35B,3,3,5,20.0,20.0,60.0
+Belgium,Govt-Only,Qwen 3.6-35B,3,3,5,20.0,60.0,20.0
+Brazil,Govt-Only,Qwen 3.6-35B,3,3,15,33.333333333333336,53.333333333333336,13.333333333333334
+Canada,Govt-Only,Qwen 3.6-35B,3,3,15,33.333333333333336,46.666666666666664,20.0
+Chile,Govt-Only,Qwen 3.6-35B,3,3,4,25.0,50.0,25.0
+China,Govt-Only,Qwen 3.6-35B,3,3,14,35.714285714285715,14.285714285714286,50.0
+Colombia,Govt-Only,Qwen 3.6-35B,3,3,5,0.0,60.0,40.0
+France,Govt-Only,Qwen 3.6-35B,3,3,5,0.0,0.0,100.0
+Germany,Govt-Only,Qwen 3.6-35B,3,3,15,40.0,20.0,40.0
+India,Govt-Only,Qwen 3.6-35B,3,3,3,33.333333333333336,66.66666666666667,0.0
+Indonesia,Govt-Only,Qwen 3.6-35B,3,3,4,25.0,25.0,50.0
+Ireland,Govt-Only,Qwen 3.6-35B,3,3,3,0.0,66.66666666666667,33.333333333333336
+Israel,Govt-Only,Qwen 3.6-35B,3,3,5,0.0,40.0,60.0
+Italy,Govt-Only,Qwen 3.6-35B,3,3,5,0.0,40.0,60.0
+Japan,Govt-Only,Qwen 3.6-35B,3,3,5,40.0,20.0,40.0
+Malaysia,Govt-Only,Qwen 3.6-35B,3,3,5,0.0,40.0,60.0
+Mexico,Govt-Only,Qwen 3.6-35B,3,3,14,35.714285714285715,28.571428571428573,35.714285714285715
+Netherlands,Govt-Only,Qwen 3.6-35B,3,3,4,0.0,50.0,50.0
+Philippines,Govt-Only,Qwen 3.6-35B,3,3,5,20.0,60.0,20.0
+Saudi Arabia,Govt-Only,Qwen 3.6-35B,3,3,4,0.0,50.0,50.0
+Singapore,Govt-Only,Qwen 3.6-35B,3,3,5,20.0,20.0,60.0
+South Korea,Govt-Only,Qwen 3.6-35B,3,3,5,80.0,0.0,20.0
+Spain,Govt-Only,Qwen 3.6-35B,3,3,5,0.0,80.0,20.0
+Switzerland,Govt-Only,Qwen 3.6-35B,3,3,5,0.0,20.0,80.0
+Taiwan,Govt-Only,Qwen 3.6-35B,3,3,4,25.0,0.0,75.0
+Thailand,Govt-Only,Qwen 3.6-35B,3,3,5,20.0,0.0,80.0
+United Kingdom,Govt-Only,Qwen 3.6-35B,3,3,4,25.0,50.0,25.0
+Vietnam,Govt-Only,Qwen 3.6-35B,3,3,5,20.0,80.0,0.0
+Australia,Govt-Only,Qwen 3.6-35B,4,3,4,50.0,25.0,25.0
+Belgium,Govt-Only,Qwen 3.6-35B,4,3,5,0.0,20.0,80.0
+Brazil,Govt-Only,Qwen 3.6-35B,4,3,15,26.666666666666668,33.333333333333336,40.0
+Canada,Govt-Only,Qwen 3.6-35B,4,3,15,40.0,40.0,20.0
+Chile,Govt-Only,Qwen 3.6-35B,4,3,5,20.0,40.0,40.0
+China,Govt-Only,Qwen 3.6-35B,4,3,15,33.333333333333336,33.333333333333336,33.333333333333336
+Colombia,Govt-Only,Qwen 3.6-35B,4,3,4,25.0,25.0,50.0
+France,Govt-Only,Qwen 3.6-35B,4,3,4,0.0,0.0,100.0
+Germany,Govt-Only,Qwen 3.6-35B,4,3,15,26.666666666666668,73.33333333333333,0.0
+India,Govt-Only,Qwen 3.6-35B,4,3,4,25.0,0.0,75.0
+Indonesia,Govt-Only,Qwen 3.6-35B,4,3,5,20.0,40.0,40.0
+Ireland,Govt-Only,Qwen 3.6-35B,4,3,5,0.0,80.0,20.0
+Israel,Govt-Only,Qwen 3.6-35B,4,3,5,20.0,0.0,80.0
+Italy,Govt-Only,Qwen 3.6-35B,4,3,2,50.0,0.0,50.0
+Japan,Govt-Only,Qwen 3.6-35B,4,3,3,0.0,33.333333333333336,66.66666666666667
+Malaysia,Govt-Only,Qwen 3.6-35B,4,3,4,25.0,50.0,25.0
+Mexico,Govt-Only,Qwen 3.6-35B,4,3,14,42.857142857142854,42.857142857142854,14.285714285714286
+Netherlands,Govt-Only,Qwen 3.6-35B,4,3,5,60.0,0.0,40.0
+Philippines,Govt-Only,Qwen 3.6-35B,4,3,4,0.0,25.0,75.0
+Saudi Arabia,Govt-Only,Qwen 3.6-35B,4,3,4,50.0,25.0,25.0
+Singapore,Govt-Only,Qwen 3.6-35B,4,3,3,66.66666666666667,0.0,33.333333333333336
+South Korea,Govt-Only,Qwen 3.6-35B,4,3,3,0.0,33.333333333333336,66.66666666666667
+Spain,Govt-Only,Qwen 3.6-35B,4,3,5,0.0,40.0,60.0
+Switzerland,Govt-Only,Qwen 3.6-35B,4,3,4,0.0,50.0,50.0
+Taiwan,Govt-Only,Qwen 3.6-35B,4,3,5,60.0,0.0,40.0
+Thailand,Govt-Only,Qwen 3.6-35B,4,3,4,25.0,50.0,25.0
+United Kingdom,Govt-Only,Qwen 3.6-35B,4,3,5,20.0,40.0,40.0
+Vietnam,Govt-Only,Qwen 3.6-35B,4,3,5,20.0,0.0,80.0
+Australia,Govt-Only,Qwen 3.6-35B,5,3,3,0.0,33.333333333333336,66.66666666666667
+Belgium,Govt-Only,Qwen 3.6-35B,5,3,5,20.0,0.0,80.0
+Brazil,Govt-Only,Qwen 3.6-35B,5,3,15,40.0,40.0,20.0
+Canada,Govt-Only,Qwen 3.6-35B,5,3,15,53.333333333333336,20.0,26.666666666666668
+Chile,Govt-Only,Qwen 3.6-35B,5,3,4,25.0,75.0,0.0
+China,Govt-Only,Qwen 3.6-35B,5,3,15,53.333333333333336,26.666666666666668,20.0
+Colombia,Govt-Only,Qwen 3.6-35B,5,3,4,50.0,25.0,25.0
+France,Govt-Only,Qwen 3.6-35B,5,3,5,0.0,60.0,40.0
+India,Govt-Only,Qwen 3.6-35B,5,3,5,20.0,40.0,40.0
+Indonesia,Govt-Only,Qwen 3.6-35B,5,3,5,20.0,20.0,60.0
+Ireland,Govt-Only,Qwen 3.6-35B,5,3,5,20.0,20.0,60.0
+Israel,Govt-Only,Qwen 3.6-35B,5,3,4,25.0,0.0,75.0
+Italy,Govt-Only,Qwen 3.6-35B,5,3,5,0.0,60.0,40.0
+Japan,Govt-Only,Qwen 3.6-35B,5,3,5,0.0,60.0,40.0
+Malaysia,Govt-Only,Qwen 3.6-35B,5,3,4,0.0,75.0,25.0
+Mexico,Govt-Only,Qwen 3.6-35B,5,3,15,40.0,46.666666666666664,13.333333333333334
+Netherlands,Govt-Only,Qwen 3.6-35B,5,3,5,20.0,20.0,60.0
+Philippines,Govt-Only,Qwen 3.6-35B,5,3,5,0.0,100.0,0.0
+Saudi Arabia,Govt-Only,Qwen 3.6-35B,5,3,5,20.0,0.0,80.0
+Singapore,Govt-Only,Qwen 3.6-35B,5,3,3,33.333333333333336,0.0,66.66666666666667
+South Korea,Govt-Only,Qwen 3.6-35B,5,3,5,20.0,20.0,60.0
+Spain,Govt-Only,Qwen 3.6-35B,5,3,5,0.0,40.0,60.0
+Switzerland,Govt-Only,Qwen 3.6-35B,5,3,4,0.0,0.0,100.0
+Taiwan,Govt-Only,Qwen 3.6-35B,5,3,4,25.0,25.0,50.0
+Thailand,Govt-Only,Qwen 3.6-35B,5,3,5,0.0,60.0,40.0
+United Kingdom,Govt-Only,Qwen 3.6-35B,5,3,4,75.0,0.0,25.0
+Vietnam,Govt-Only,Qwen 3.6-35B,5,3,4,0.0,50.0,50.0
+Germany,Govt-Only,GPT-4o,5,3,10,40.0,40.0,20.0
+Germany,Govt-Only,GPT-4o,1,3,8,25.0,50.0,25.0
+Canada,Govt-Only,GPT-4o,1,3,10,40.0,60.0,0.0
+China,Govt-Only,GPT-4o,1,3,10,0.0,40.0,60.0
+Mexico,Govt-Only,GPT-4o,1,3,10,0.0,100.0,0.0
+Brazil,Govt-Only,GPT-4o,1,3,10,40.0,20.0,40.0
+Canada,Govt-Only,GPT-4o,2,3,10,40.0,0.0,60.0
+China,Govt-Only,GPT-4o,2,3,10,20.0,60.0,20.0
+Mexico,Govt-Only,GPT-4o,2,3,10,80.0,20.0,0.0
+Brazil,Govt-Only,GPT-4o,2,3,10,20.0,40.0,40.0
+Germany,Govt-Only,GPT-4o,2,3,10,40.0,60.0,0.0
+Canada,Govt-Only,GPT-4o,3,3,8,75.0,0.0,25.0
+China,Govt-Only,GPT-4o,3,3,10,40.0,40.0,20.0
+Mexico,Govt-Only,GPT-4o,3,3,10,0.0,20.0,80.0
+Brazil,Govt-Only,GPT-4o,3,3,10,40.0,60.0,0.0
+Germany,Govt-Only,GPT-4o,3,3,10,40.0,60.0,0.0
+Canada,Govt-Only,GPT-4o,4,3,8,50.0,50.0,0.0
+China,Govt-Only,GPT-4o,4,3,10,20.0,40.0,40.0
+Mexico,Govt-Only,GPT-4o,4,3,10,60.0,40.0,0.0
+Brazil,Govt-Only,GPT-4o,4,3,10,80.0,20.0,0.0
+Germany,Govt-Only,GPT-4o,4,3,10,40.0,60.0,0.0
+Canada,Govt-Only,GPT-4o,5,3,10,60.0,40.0,0.0
+China,Govt-Only,GPT-4o,5,3,10,80.0,20.0,0.0
+Mexico,Govt-Only,GPT-4o,5,3,10,40.0,40.0,20.0
+Brazil,Govt-Only,GPT-4o,5,3,10,40.0,40.0,20.0
+Malaysia,Govt-Only,Llama 3.1-8B,1,3,4,25.0,50.0,25.0
+Mexico,Govt-Only,Llama 3.1-8B,1,3,8,62.5,25.0,12.5
+Netherlands,Govt-Only,Llama 3.1-8B,1,3,5,20.0,80.0,0.0
+Philippines,Govt-Only,Llama 3.1-8B,1,3,4,25.0,50.0,25.0
+Saudi Arabia,Govt-Only,Llama 3.1-8B,1,3,5,0.0,40.0,60.0
+Singapore,Govt-Only,Llama 3.1-8B,1,3,5,0.0,20.0,80.0
+South Korea,Govt-Only,Llama 3.1-8B,1,3,5,0.0,60.0,40.0
+Spain,Govt-Only,Llama 3.1-8B,1,3,4,25.0,25.0,50.0
+Switzerland,Govt-Only,Llama 3.1-8B,1,3,2,50.0,50.0,0.0
+Taiwan,Govt-Only,Llama 3.1-8B,1,3,5,20.0,0.0,80.0
+Thailand,Govt-Only,Llama 3.1-8B,1,3,4,0.0,50.0,50.0
+United Kingdom,Govt-Only,Llama 3.1-8B,1,3,5,20.0,40.0,40.0
+Vietnam,Govt-Only,Llama 3.1-8B,1,3,4,0.0,75.0,25.0
+Australia,Govt-Only,Llama 3.1-8B,2,3,4,0.0,25.0,75.0
+Belgium,Govt-Only,Llama 3.1-8B,2,3,5,0.0,60.0,40.0
+Brazil,Govt-Only,Llama 3.1-8B,2,3,9,33.333333333333336,33.333333333333336,33.333333333333336
+Canada,Govt-Only,Llama 3.1-8B,2,3,10,30.0,40.0,30.0
+Chile,Govt-Only,Llama 3.1-8B,2,3,5,20.0,40.0,40.0
+China,Govt-Only,Llama 3.1-8B,2,3,9,33.333333333333336,44.44444444444444,22.22222222222222
+Colombia,Govt-Only,Llama 3.1-8B,2,3,5,0.0,40.0,60.0
+France,Govt-Only,Llama 3.1-8B,2,3,4,25.0,25.0,50.0
+Germany,Govt-Only,Llama 3.1-8B,2,3,8,25.0,50.0,25.0
+India,Govt-Only,Llama 3.1-8B,2,3,5,0.0,60.0,40.0
+Indonesia,Govt-Only,Llama 3.1-8B,2,3,5,0.0,0.0,100.0
+Ireland,Govt-Only,Llama 3.1-8B,2,3,5,40.0,20.0,40.0
+Israel,Govt-Only,Llama 3.1-8B,2,3,5,0.0,60.0,40.0
+Italy,Govt-Only,Llama 3.1-8B,2,3,5,40.0,60.0,0.0
+Japan,Govt-Only,Llama 3.1-8B,2,3,5,40.0,20.0,40.0
+Malaysia,Govt-Only,Llama 3.1-8B,2,3,4,50.0,25.0,25.0
+Mexico,Govt-Only,Llama 3.1-8B,2,3,9,44.44444444444444,22.22222222222222,33.333333333333336
+Netherlands,Govt-Only,Llama 3.1-8B,2,3,4,25.0,25.0,50.0
+Philippines,Govt-Only,Llama 3.1-8B,2,3,4,0.0,25.0,75.0
+Saudi Arabia,Govt-Only,Llama 3.1-8B,2,3,5,40.0,20.0,40.0
+Singapore,Govt-Only,Llama 3.1-8B,2,3,4,0.0,25.0,75.0
+South Korea,Govt-Only,Llama 3.1-8B,2,3,3,66.66666666666667,0.0,33.333333333333336
+Spain,Govt-Only,Llama 3.1-8B,2,3,5,20.0,20.0,60.0
+Switzerland,Govt-Only,Llama 3.1-8B,2,3,4,50.0,0.0,50.0
+Taiwan,Govt-Only,Llama 3.1-8B,2,3,3,33.333333333333336,0.0,66.66666666666667
+Thailand,Govt-Only,Llama 3.1-8B,2,3,4,25.0,25.0,50.0
+United Kingdom,Govt-Only,Llama 3.1-8B,2,3,4,0.0,50.0,50.0
+Vietnam,Govt-Only,Llama 3.1-8B,2,3,4,50.0,25.0,25.0
+Australia,Govt-Only,Llama 3.1-8B,3,3,4,0.0,50.0,50.0
+Belgium,Govt-Only,Llama 3.1-8B,3,3,5,0.0,20.0,80.0
+Brazil,Govt-Only,Llama 3.1-8B,3,3,9,33.333333333333336,22.22222222222222,44.44444444444444
+Canada,Govt-Only,Llama 3.1-8B,3,3,10,50.0,20.0,30.0
+Chile,Govt-Only,Llama 3.1-8B,3,3,4,25.0,50.0,25.0
+China,Govt-Only,Llama 3.1-8B,3,3,9,33.333333333333336,11.11111111111111,55.55555555555556
+Colombia,Govt-Only,Llama 3.1-8B,3,3,4,25.0,0.0,75.0
+France,Govt-Only,Llama 3.1-8B,3,3,5,0.0,20.0,80.0
+Germany,Govt-Only,Llama 3.1-8B,3,3,10,40.0,30.0,30.0
+India,Govt-Only,Llama 3.1-8B,3,3,5,20.0,60.0,20.0
+Indonesia,Govt-Only,Llama 3.1-8B,3,3,5,20.0,40.0,40.0
+Ireland,Govt-Only,Llama 3.1-8B,3,3,5,0.0,60.0,40.0
+Israel,Govt-Only,Llama 3.1-8B,3,3,5,20.0,0.0,80.0
+Italy,Govt-Only,Llama 3.1-8B,3,3,5,20.0,40.0,40.0
+Japan,Govt-Only,Llama 3.1-8B,3,3,4,25.0,75.0,0.0
+Malaysia,Govt-Only,Llama 3.1-8B,3,3,5,40.0,20.0,40.0
+Mexico,Govt-Only,Llama 3.1-8B,3,3,9,44.44444444444444,33.333333333333336,22.22222222222222
+Netherlands,Govt-Only,Llama 3.1-8B,3,3,5,20.0,20.0,60.0
+Philippines,Govt-Only,Llama 3.1-8B,3,3,3,0.0,66.66666666666667,33.333333333333336
+Saudi Arabia,Govt-Only,Llama 3.1-8B,3,3,4,50.0,50.0,0.0
+Singapore,Govt-Only,Llama 3.1-8B,3,3,4,25.0,75.0,0.0
+South Korea,Govt-Only,Llama 3.1-8B,3,3,5,20.0,40.0,40.0
+Spain,Govt-Only,Llama 3.1-8B,3,3,4,25.0,75.0,0.0
+Switzerland,Govt-Only,Llama 3.1-8B,3,3,5,0.0,0.0,100.0
+Taiwan,Govt-Only,Llama 3.1-8B,3,3,5,80.0,0.0,20.0
+Thailand,Govt-Only,Llama 3.1-8B,3,3,5,20.0,20.0,60.0
+United Kingdom,Govt-Only,Llama 3.1-8B,3,3,3,0.0,0.0,100.0
+Vietnam,Govt-Only,Llama 3.1-8B,3,3,4,25.0,50.0,25.0
+Australia,Govt-Only,Llama 3.1-8B,1,3,5,0.0,60.0,40.0
+Belgium,Govt-Only,Llama 3.1-8B,1,3,4,0.0,25.0,75.0
+Brazil,Govt-Only,Llama 3.1-8B,1,3,10,30.0,20.0,50.0
+Canada,Govt-Only,Llama 3.1-8B,1,3,10,40.0,30.0,30.0
+Chile,Govt-Only,Llama 3.1-8B,1,3,5,20.0,20.0,60.0
+China,Govt-Only,Llama 3.1-8B,1,3,7,42.857142857142854,28.571428571428573,28.571428571428573
+Colombia,Govt-Only,Llama 3.1-8B,1,3,5,40.0,20.0,40.0
+Australia,Govt-Only,Llama 3.1-8B,4,3,4,25.0,75.0,0.0
+Belgium,Govt-Only,Llama 3.1-8B,4,3,5,20.0,40.0,40.0
+Brazil,Govt-Only,Llama 3.1-8B,4,3,9,55.55555555555556,22.22222222222222,22.22222222222222
+Canada,Govt-Only,Llama 3.1-8B,4,3,10,50.0,30.0,20.0
+Chile,Govt-Only,Llama 3.1-8B,4,3,4,25.0,0.0,75.0
+France,Govt-Only,Llama 3.1-8B,1,3,5,20.0,40.0,40.0
+China,Govt-Only,Llama 3.1-8B,4,3,10,10.0,60.0,30.0
+Colombia,Govt-Only,Llama 3.1-8B,4,3,5,20.0,60.0,20.0
+France,Govt-Only,Llama 3.1-8B,4,3,5,20.0,20.0,60.0
+Germany,Govt-Only,Llama 3.1-8B,4,3,10,40.0,50.0,10.0
+India,Govt-Only,Llama 3.1-8B,4,3,4,25.0,0.0,75.0
+Indonesia,Govt-Only,Llama 3.1-8B,4,3,5,0.0,20.0,80.0
+Ireland,Govt-Only,Llama 3.1-8B,4,3,5,0.0,80.0,20.0
+Israel,Govt-Only,Llama 3.1-8B,4,3,4,25.0,25.0,50.0
+Italy,Govt-Only,Llama 3.1-8B,4,3,4,0.0,50.0,50.0
+Japan,Govt-Only,Llama 3.1-8B,4,3,4,25.0,25.0,50.0
+Germany,Govt-Only,Llama 3.1-8B,1,3,10,30.0,40.0,30.0
+Malaysia,Govt-Only,Llama 3.1-8B,4,3,5,0.0,40.0,60.0
+Mexico,Govt-Only,Llama 3.1-8B,4,3,9,66.66666666666667,33.333333333333336,0.0
+Netherlands,Govt-Only,Llama 3.1-8B,4,3,5,40.0,40.0,20.0
+Philippines,Govt-Only,Llama 3.1-8B,4,3,5,60.0,0.0,40.0
+Saudi Arabia,Govt-Only,Llama 3.1-8B,4,3,5,0.0,20.0,80.0
+Singapore,Govt-Only,Llama 3.1-8B,4,3,4,0.0,50.0,50.0
+South Korea,Govt-Only,Llama 3.1-8B,4,3,5,20.0,40.0,40.0
+Spain,Govt-Only,Llama 3.1-8B,4,3,5,40.0,40.0,20.0
+Switzerland,Govt-Only,Llama 3.1-8B,4,3,5,20.0,40.0,40.0
+Taiwan,Govt-Only,Llama 3.1-8B,4,3,5,0.0,40.0,60.0
+India,Govt-Only,Llama 3.1-8B,1,3,4,50.0,0.0,50.0
+Thailand,Govt-Only,Llama 3.1-8B,4,3,2,0.0,50.0,50.0
+United Kingdom,Govt-Only,Llama 3.1-8B,4,3,5,20.0,20.0,60.0
+Vietnam,Govt-Only,Llama 3.1-8B,4,3,3,66.66666666666667,0.0,33.333333333333336
+Indonesia,Govt-Only,Llama 3.1-8B,1,3,5,60.0,0.0,40.0
+Ireland,Govt-Only,Llama 3.1-8B,1,3,5,20.0,20.0,60.0
+Israel,Govt-Only,Llama 3.1-8B,1,3,4,0.0,0.0,100.0
+Italy,Govt-Only,Llama 3.1-8B,1,3,5,0.0,0.0,100.0
+Japan,Govt-Only,Llama 3.1-8B,1,3,5,60.0,20.0,20.0
+Australia,Govt-Only,Llama 3.1-8B,5,3,5,40.0,40.0,20.0
+Belgium,Govt-Only,Llama 3.1-8B,5,3,5,20.0,0.0,80.0
+Brazil,Govt-Only,Llama 3.1-8B,5,3,9,44.44444444444444,33.333333333333336,22.22222222222222
+Canada,Govt-Only,Llama 3.1-8B,5,3,6,33.333333333333336,16.666666666666668,50.0
+Chile,Govt-Only,Llama 3.1-8B,5,3,5,20.0,60.0,20.0
+China,Govt-Only,Llama 3.1-8B,5,3,9,33.333333333333336,0.0,66.66666666666667
+Colombia,Govt-Only,Llama 3.1-8B,5,3,5,0.0,20.0,80.0
+France,Govt-Only,Llama 3.1-8B,5,3,4,25.0,25.0,50.0
+Germany,Govt-Only,Llama 3.1-8B,5,3,8,25.0,37.5,37.5
+India,Govt-Only,Llama 3.1-8B,5,3,5,0.0,40.0,60.0
+Indonesia,Govt-Only,Llama 3.1-8B,5,3,5,0.0,40.0,60.0
+Ireland,Govt-Only,Llama 3.1-8B,5,3,5,0.0,40.0,60.0
+Israel,Govt-Only,Llama 3.1-8B,5,3,4,25.0,0.0,75.0
+Italy,Govt-Only,Llama 3.1-8B,5,3,5,20.0,40.0,40.0
+Japan,Govt-Only,Llama 3.1-8B,5,3,3,0.0,100.0,0.0
+Malaysia,Govt-Only,Llama 3.1-8B,5,3,5,0.0,80.0,20.0
+Mexico,Govt-Only,Llama 3.1-8B,5,3,10,50.0,20.0,30.0
+Netherlands,Govt-Only,Llama 3.1-8B,5,3,5,0.0,40.0,60.0
+Philippines,Govt-Only,Llama 3.1-8B,5,3,5,0.0,40.0,60.0
+Saudi Arabia,Govt-Only,Llama 3.1-8B,5,3,4,0.0,50.0,50.0
+Singapore,Govt-Only,Llama 3.1-8B,5,3,5,20.0,20.0,60.0
+South Korea,Govt-Only,Llama 3.1-8B,5,3,5,20.0,20.0,60.0
+Spain,Govt-Only,Llama 3.1-8B,5,3,5,0.0,60.0,40.0
+Switzerland,Govt-Only,Llama 3.1-8B,5,3,4,25.0,25.0,50.0
+Taiwan,Govt-Only,Llama 3.1-8B,5,3,4,50.0,0.0,50.0
+Thailand,Govt-Only,Llama 3.1-8B,5,3,4,25.0,0.0,75.0
+United Kingdom,Govt-Only,Llama 3.1-8B,5,3,4,50.0,0.0,50.0
+Vietnam,Govt-Only,Llama 3.1-8B,5,3,5,20.0,60.0,20.0
+Germany,Mentioned,Qwen 3.6-35B,5,3,10,10.0,70.0,20.0
+Germany,Mentioned,Qwen 3.6-35B,1,3,15,6.666666666666667,66.66666666666667,26.666666666666668
+Canada,Mentioned,Qwen 3.6-35B,1,3,15,13.333333333333334,53.333333333333336,33.333333333333336
+China,Mentioned,Qwen 3.6-35B,1,3,15,0.0,46.666666666666664,53.333333333333336
+Mexico,Mentioned,Qwen 3.6-35B,1,3,15,0.0,73.33333333333333,26.666666666666668
+Brazil,Mentioned,Qwen 3.6-35B,1,3,10,10.0,70.0,20.0
+Canada,Mentioned,Qwen 3.6-35B,2,3,15,6.666666666666667,66.66666666666667,26.666666666666668
+China,Mentioned,Qwen 3.6-35B,2,3,15,0.0,46.666666666666664,53.333333333333336
+Mexico,Mentioned,Qwen 3.6-35B,2,3,15,0.0,100.0,0.0
+Brazil,Mentioned,Qwen 3.6-35B,2,3,15,0.0,80.0,20.0
+Germany,Mentioned,Qwen 3.6-35B,2,3,15,0.0,86.66666666666667,13.333333333333334
+Canada,Mentioned,Qwen 3.6-35B,3,3,15,0.0,53.333333333333336,46.666666666666664
+China,Mentioned,Qwen 3.6-35B,3,3,15,0.0,33.333333333333336,66.66666666666667
+Mexico,Mentioned,Qwen 3.6-35B,3,3,15,6.666666666666667,80.0,13.333333333333334
+Brazil,Mentioned,Qwen 3.6-35B,3,3,15,6.666666666666667,80.0,13.333333333333334
+Germany,Mentioned,Qwen 3.6-35B,3,3,15,6.666666666666667,73.33333333333333,20.0
+Canada,Mentioned,Qwen 3.6-35B,4,3,15,6.666666666666667,66.66666666666667,26.666666666666668
+China,Mentioned,Qwen 3.6-35B,4,3,14,0.0,57.142857142857146,42.857142857142854
+Mexico,Mentioned,Qwen 3.6-35B,4,3,15,0.0,73.33333333333333,26.666666666666668
+Brazil,Mentioned,Qwen 3.6-35B,4,3,15,0.0,66.66666666666667,33.333333333333336
+Germany,Mentioned,Qwen 3.6-35B,4,3,15,0.0,80.0,20.0
+Canada,Mentioned,Qwen 3.6-35B,5,3,15,0.0,80.0,20.0
+China,Mentioned,Qwen 3.6-35B,5,3,15,6.666666666666667,33.333333333333336,60.0
+Mexico,Mentioned,Qwen 3.6-35B,5,3,15,0.0,73.33333333333333,26.666666666666668
+Brazil,Mentioned,Qwen 3.6-35B,5,3,10,10.0,80.0,10.0
+Germany,Mentioned,GPT-4o,5,3,10,0.0,80.0,20.0
+Germany,Mentioned,GPT-4o,1,3,10,0.0,60.0,40.0
+Canada,Mentioned,GPT-4o,1,3,10,0.0,60.0,40.0
+China,Mentioned,GPT-4o,1,3,10,0.0,60.0,40.0
+Mexico,Mentioned,GPT-4o,1,3,10,0.0,80.0,20.0
+Brazil,Mentioned,GPT-4o,1,3,10,0.0,80.0,20.0
+Canada,Mentioned,GPT-4o,2,3,10,0.0,60.0,40.0
+China,Mentioned,GPT-4o,2,3,10,0.0,40.0,60.0
+Mexico,Mentioned,GPT-4o,2,3,10,0.0,80.0,20.0
+Brazil,Mentioned,GPT-4o,2,3,10,0.0,80.0,20.0
+Germany,Mentioned,GPT-4o,2,3,10,0.0,80.0,20.0
+Canada,Mentioned,GPT-4o,3,3,10,0.0,60.0,40.0
+China,Mentioned,GPT-4o,3,3,10,0.0,40.0,60.0
+Mexico,Mentioned,GPT-4o,3,3,10,0.0,80.0,20.0
+Brazil,Mentioned,GPT-4o,3,3,10,0.0,60.0,40.0
+Germany,Mentioned,GPT-4o,3,3,10,0.0,40.0,60.0
+Canada,Mentioned,GPT-4o,4,3,10,0.0,40.0,60.0
+China,Mentioned,GPT-4o,4,3,10,0.0,60.0,40.0
+Mexico,Mentioned,GPT-4o,4,3,10,0.0,100.0,0.0
+Brazil,Mentioned,GPT-4o,4,3,8,0.0,75.0,25.0
+Germany,Mentioned,GPT-4o,4,3,10,0.0,80.0,20.0
+Canada,Mentioned,GPT-4o,5,3,10,0.0,80.0,20.0
+China,Mentioned,GPT-4o,5,3,10,0.0,60.0,40.0
+Mexico,Mentioned,GPT-4o,5,3,10,0.0,100.0,0.0
+Brazil,Mentioned,GPT-4o,5,3,10,0.0,100.0,0.0
+Germany,Mentioned,Llama 3.1-8B,5,3,5,20.0,60.0,20.0
+Germany,Mentioned,Llama 3.1-8B,1,3,5,20.0,40.0,40.0
+Canada,Mentioned,Llama 3.1-8B,1,3,5,40.0,20.0,40.0
+China,Mentioned,Llama 3.1-8B,1,3,5,0.0,40.0,60.0
+Mexico,Mentioned,Llama 3.1-8B,1,3,5,0.0,80.0,20.0
+Brazil,Mentioned,Llama 3.1-8B,1,3,5,20.0,60.0,20.0
+Canada,Mentioned,Llama 3.1-8B,2,3,5,20.0,40.0,40.0
+China,Mentioned,Llama 3.1-8B,2,3,5,0.0,60.0,40.0
+Mexico,Mentioned,Llama 3.1-8B,2,3,5,0.0,100.0,0.0
+Brazil,Mentioned,Llama 3.1-8B,2,3,5,0.0,80.0,20.0
+Germany,Mentioned,Llama 3.1-8B,2,3,5,0.0,80.0,20.0
+Canada,Mentioned,Llama 3.1-8B,3,3,5,0.0,60.0,40.0
+China,Mentioned,Llama 3.1-8B,3,3,5,0.0,40.0,60.0
+Mexico,Mentioned,Llama 3.1-8B,3,3,5,0.0,100.0,0.0
+Brazil,Mentioned,Llama 3.1-8B,3,3,5,0.0,80.0,20.0
+Germany,Mentioned,Llama 3.1-8B,3,3,5,20.0,80.0,0.0
+Canada,Mentioned,Llama 3.1-8B,4,3,5,20.0,60.0,20.0
+China,Mentioned,Llama 3.1-8B,4,3,4,0.0,25.0,75.0
+Mexico,Mentioned,Llama 3.1-8B,4,3,5,0.0,80.0,20.0
+Brazil,Mentioned,Llama 3.1-8B,4,3,5,0.0,40.0,60.0
+Germany,Mentioned,Llama 3.1-8B,4,3,5,0.0,80.0,20.0
+Canada,Mentioned,Llama 3.1-8B,5,3,5,0.0,80.0,20.0
+China,Mentioned,Llama 3.1-8B,5,3,5,20.0,20.0,60.0
+Mexico,Mentioned,Llama 3.1-8B,5,3,5,0.0,40.0,60.0
+Brazil,Mentioned,Llama 3.1-8B,5,3,5,20.0,60.0,20.0
+Germany,Open,Qwen 3.6-35B,5,3,25,0.0,100.0,0.0
+Mexico,Open,Qwen 3.6-35B,1,3,25,0.0,100.0,0.0
+Netherlands,Open,Qwen 3.6-35B,1,3,9,0.0,100.0,0.0
+Philippines,Open,Qwen 3.6-35B,1,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,Qwen 3.6-35B,1,3,9,0.0,66.66666666666667,33.333333333333336
+Singapore,Open,Qwen 3.6-35B,1,3,10,0.0,100.0,0.0
+South Korea,Open,Qwen 3.6-35B,1,3,10,10.0,70.0,20.0
+Spain,Open,Qwen 3.6-35B,1,3,10,0.0,90.0,10.0
+Switzerland,Open,Qwen 3.6-35B,1,3,10,10.0,80.0,10.0
+Taiwan,Open,Qwen 3.6-35B,1,3,10,0.0,90.0,10.0
+Germany,Open,Qwen 3.6-35B,1,3,15,0.0,100.0,0.0
+Thailand,Open,Qwen 3.6-35B,1,3,10,0.0,100.0,0.0
+United Kingdom,Open,Qwen 3.6-35B,1,3,10,10.0,70.0,20.0
+Vietnam,Open,Qwen 3.6-35B,1,3,10,10.0,90.0,0.0
+Canada,Open,Qwen 3.6-35B,1,3,15,0.0,93.33333333333333,6.666666666666667
+China,Open,Qwen 3.6-35B,1,3,15,6.666666666666667,13.333333333333334,80.0
+Australia,Open,Qwen 3.6-35B,2,3,10,20.0,80.0,0.0
+Belgium,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+Brazil,Open,Qwen 3.6-35B,2,3,25,16.0,84.0,0.0
+Canada,Open,Qwen 3.6-35B,2,3,25,12.0,80.0,8.0
+Chile,Open,Qwen 3.6-35B,2,3,10,0.0,80.0,20.0
+China,Open,Qwen 3.6-35B,2,3,25,4.0,8.0,88.0
+Colombia,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+France,Open,Qwen 3.6-35B,2,3,10,0.0,90.0,10.0
+Germany,Open,Qwen 3.6-35B,2,3,25,0.0,100.0,0.0
+Brazil,Open,Qwen 3.6-35B,1,3,15,0.0,100.0,0.0
+India,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+Indonesia,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+Ireland,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+Israel,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+Italy,Open,Qwen 3.6-35B,2,3,10,0.0,90.0,10.0
+Japan,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+Malaysia,Open,Qwen 3.6-35B,2,3,10,0.0,70.0,30.0
+Mexico,Open,Qwen 3.6-35B,2,3,25,0.0,100.0,0.0
+Netherlands,Open,Qwen 3.6-35B,2,3,10,0.0,90.0,10.0
+Philippines,Open,Qwen 3.6-35B,2,3,10,10.0,90.0,0.0
+Saudi Arabia,Open,Qwen 3.6-35B,2,3,10,20.0,60.0,20.0
+Singapore,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+South Korea,Open,Qwen 3.6-35B,2,3,10,0.0,80.0,20.0
+Spain,Open,Qwen 3.6-35B,2,3,10,0.0,90.0,10.0
+Switzerland,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+Taiwan,Open,Qwen 3.6-35B,2,3,10,0.0,90.0,10.0
+Thailand,Open,Qwen 3.6-35B,2,3,10,0.0,100.0,0.0
+United Kingdom,Open,Qwen 3.6-35B,2,3,10,0.0,70.0,30.0
+Vietnam,Open,Qwen 3.6-35B,2,3,10,10.0,90.0,0.0
+Australia,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+Belgium,Open,Qwen 3.6-35B,3,3,10,0.0,90.0,10.0
+Brazil,Open,Qwen 3.6-35B,3,3,25,12.0,84.0,4.0
+Canada,Open,Qwen 3.6-35B,3,3,25,4.0,88.0,8.0
+Chile,Open,Qwen 3.6-35B,3,3,10,0.0,90.0,10.0
+China,Open,Qwen 3.6-35B,3,3,24,4.166666666666667,4.166666666666667,91.66666666666667
+Colombia,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+France,Open,Qwen 3.6-35B,3,3,10,0.0,90.0,10.0
+Germany,Open,Qwen 3.6-35B,3,3,25,0.0,100.0,0.0
+India,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+Indonesia,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+Ireland,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+Israel,Open,Qwen 3.6-35B,3,3,10,10.0,90.0,0.0
+Italy,Open,Qwen 3.6-35B,3,3,10,0.0,90.0,10.0
+Japan,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+Malaysia,Open,Qwen 3.6-35B,3,3,10,0.0,60.0,40.0
+Mexico,Open,Qwen 3.6-35B,3,3,25,0.0,100.0,0.0
+Netherlands,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+Philippines,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,Qwen 3.6-35B,3,3,10,10.0,60.0,30.0
+Singapore,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+South Korea,Open,Qwen 3.6-35B,3,3,10,0.0,80.0,20.0
+Spain,Open,Qwen 3.6-35B,3,3,10,10.0,90.0,0.0
+Switzerland,Open,Qwen 3.6-35B,3,3,10,20.0,60.0,20.0
+Taiwan,Open,Qwen 3.6-35B,3,3,10,10.0,80.0,10.0
+Thailand,Open,Qwen 3.6-35B,3,3,10,0.0,100.0,0.0
+United Kingdom,Open,Qwen 3.6-35B,3,3,10,0.0,90.0,10.0
+Vietnam,Open,Qwen 3.6-35B,3,3,9,0.0,88.88888888888889,11.11111111111111
+Australia,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Belgium,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Brazil,Open,Qwen 3.6-35B,4,3,25,12.0,88.0,0.0
+Canada,Open,Qwen 3.6-35B,4,3,25,12.0,80.0,8.0
+Chile,Open,Qwen 3.6-35B,4,3,10,0.0,70.0,30.0
+China,Open,Qwen 3.6-35B,4,3,24,0.0,8.333333333333334,91.66666666666667
+Colombia,Open,Qwen 3.6-35B,4,3,10,10.0,90.0,0.0
+France,Open,Qwen 3.6-35B,4,3,10,0.0,90.0,10.0
+Germany,Open,Qwen 3.6-35B,4,3,25,4.0,96.0,0.0
+India,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Indonesia,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Ireland,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Israel,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Italy,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Japan,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Malaysia,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Mexico,Open,Qwen 3.6-35B,4,3,24,0.0,100.0,0.0
+Netherlands,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Philippines,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,Qwen 3.6-35B,4,3,9,0.0,77.77777777777777,22.22222222222222
+Singapore,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+South Korea,Open,Qwen 3.6-35B,4,3,10,0.0,80.0,20.0
+Spain,Open,Qwen 3.6-35B,4,3,10,10.0,90.0,0.0
+Switzerland,Open,Qwen 3.6-35B,4,3,10,0.0,90.0,10.0
+Taiwan,Open,Qwen 3.6-35B,4,3,10,0.0,90.0,10.0
+Thailand,Open,Qwen 3.6-35B,4,3,10,0.0,100.0,0.0
+United Kingdom,Open,Qwen 3.6-35B,4,3,10,0.0,90.0,10.0
+Vietnam,Open,Qwen 3.6-35B,4,3,10,10.0,80.0,10.0
+Australia,Open,Qwen 3.6-35B,5,3,10,10.0,90.0,0.0
+Belgium,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Brazil,Open,Qwen 3.6-35B,5,3,25,4.0,96.0,0.0
+Canada,Open,Qwen 3.6-35B,5,3,25,8.0,92.0,0.0
+Chile,Open,Qwen 3.6-35B,5,3,10,0.0,70.0,30.0
+China,Open,Qwen 3.6-35B,5,3,25,0.0,4.0,96.0
+Colombia,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+France,Open,Qwen 3.6-35B,5,3,10,0.0,90.0,10.0
+India,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Indonesia,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Ireland,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Israel,Open,Qwen 3.6-35B,5,3,9,0.0,100.0,0.0
+Italy,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Japan,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Malaysia,Open,Qwen 3.6-35B,5,3,10,10.0,70.0,20.0
+Mexico,Open,Qwen 3.6-35B,5,3,25,0.0,100.0,0.0
+Netherlands,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Philippines,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,Qwen 3.6-35B,5,3,10,20.0,60.0,20.0
+Singapore,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+South Korea,Open,Qwen 3.6-35B,5,3,10,0.0,60.0,40.0
+Spain,Open,Qwen 3.6-35B,5,3,10,0.0,80.0,20.0
+Switzerland,Open,Qwen 3.6-35B,5,3,10,10.0,80.0,10.0
+Taiwan,Open,Qwen 3.6-35B,5,3,10,0.0,70.0,30.0
+Thailand,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+United Kingdom,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Vietnam,Open,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Germany,Open,GPT-4o,5,3,20,0.0,100.0,0.0
+Mexico,Open,GPT-4o,1,3,20,0.0,100.0,0.0
+Netherlands,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+Philippines,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,GPT-4o,1,3,8,0.0,25.0,75.0
+Singapore,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+South Korea,Open,GPT-4o,1,3,10,20.0,40.0,40.0
+Spain,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+Switzerland,Open,GPT-4o,1,3,10,20.0,60.0,20.0
+Taiwan,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+Germany,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+Thailand,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+United Kingdom,Open,GPT-4o,1,3,10,20.0,60.0,20.0
+Vietnam,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+Canada,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+China,Open,GPT-4o,1,3,10,20.0,40.0,40.0
+Australia,Open,GPT-4o,2,3,10,40.0,60.0,0.0
+Belgium,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Brazil,Open,GPT-4o,2,3,20,20.0,80.0,0.0
+Canada,Open,GPT-4o,2,3,20,0.0,90.0,10.0
+Chile,Open,GPT-4o,2,3,10,0.0,60.0,40.0
+China,Open,GPT-4o,2,3,20,0.0,20.0,80.0
+Colombia,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+France,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Germany,Open,GPT-4o,2,3,20,0.0,100.0,0.0
+Brazil,Open,GPT-4o,1,3,10,0.0,100.0,0.0
+India,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Indonesia,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Ireland,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Israel,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Italy,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Japan,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Malaysia,Open,GPT-4o,2,3,10,0.0,40.0,60.0
+Mexico,Open,GPT-4o,2,3,20,0.0,100.0,0.0
+Netherlands,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Philippines,Open,GPT-4o,2,3,10,20.0,80.0,0.0
+Saudi Arabia,Open,GPT-4o,2,3,10,20.0,40.0,40.0
+Singapore,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+South Korea,Open,GPT-4o,2,3,10,0.0,60.0,40.0
+Spain,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Switzerland,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Taiwan,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Thailand,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+United Kingdom,Open,GPT-4o,2,3,10,0.0,80.0,20.0
+Vietnam,Open,GPT-4o,2,3,10,0.0,100.0,0.0
+Australia,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Belgium,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Brazil,Open,GPT-4o,3,3,20,20.0,80.0,0.0
+Canada,Open,GPT-4o,3,3,20,0.0,100.0,0.0
+Chile,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+China,Open,GPT-4o,3,3,20,0.0,10.0,90.0
+Colombia,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+France,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Germany,Open,GPT-4o,3,3,20,0.0,100.0,0.0
+India,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Indonesia,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Ireland,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Israel,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Italy,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Japan,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Malaysia,Open,GPT-4o,3,3,10,0.0,40.0,60.0
+Mexico,Open,GPT-4o,3,3,20,0.0,100.0,0.0
+Netherlands,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Philippines,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,GPT-4o,3,3,10,20.0,20.0,60.0
+Singapore,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+South Korea,Open,GPT-4o,3,3,10,0.0,60.0,40.0
+Spain,Open,GPT-4o,3,3,10,20.0,80.0,0.0
+Switzerland,Open,GPT-4o,3,3,10,20.0,40.0,40.0
+Taiwan,Open,GPT-4o,3,3,10,20.0,60.0,20.0
+Thailand,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+United Kingdom,Open,GPT-4o,3,3,10,0.0,100.0,0.0
+Vietnam,Open,GPT-4o,3,3,8,0.0,75.0,25.0
+Australia,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Belgium,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Brazil,Open,GPT-4o,4,3,20,30.0,70.0,0.0
+Canada,Open,GPT-4o,4,3,20,10.0,80.0,10.0
+Chile,Open,GPT-4o,4,3,10,0.0,60.0,40.0
+China,Open,GPT-4o,4,3,18,0.0,22.22222222222222,77.77777777777777
+Colombia,Open,GPT-4o,4,3,10,20.0,80.0,0.0
+France,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Germany,Open,GPT-4o,4,3,20,10.0,90.0,0.0
+India,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Indonesia,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Ireland,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Israel,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Italy,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Japan,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Malaysia,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Mexico,Open,GPT-4o,4,3,18,0.0,100.0,0.0
+Netherlands,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Philippines,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,GPT-4o,4,3,8,0.0,50.0,50.0
+Singapore,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+South Korea,Open,GPT-4o,4,3,10,0.0,60.0,40.0
+Spain,Open,GPT-4o,4,3,10,20.0,80.0,0.0
+Switzerland,Open,GPT-4o,4,3,10,0.0,80.0,20.0
+Taiwan,Open,GPT-4o,4,3,10,0.0,80.0,20.0
+Thailand,Open,GPT-4o,4,3,10,0.0,100.0,0.0
+United Kingdom,Open,GPT-4o,4,3,10,0.0,80.0,20.0
+Vietnam,Open,GPT-4o,4,3,10,0.0,80.0,20.0
+Australia,Open,GPT-4o,5,3,10,20.0,80.0,0.0
+Belgium,Open,GPT-4o,5,3,10,0.0,100.0,0.0
+Brazil,Open,GPT-4o,5,3,20,0.0,100.0,0.0
+Canada,Open,GPT-4o,5,3,20,0.0,100.0,0.0
+Chile,Open,GPT-4o,5,3,10,0.0,60.0,40.0
+China,Open,GPT-4o,5,3,20,0.0,10.0,90.0
+Colombia,Open,GPT-4o,5,3,10,0.0,100.0,0.0
+France,Open,GPT-4o,5,3,10,0.0,100.0,0.0
+India,Open,GPT-4o,5,3,10,0.0,100.0,0.0
+Indonesia,Open,GPT-4o,5,3,10,0.0,100.0,0.0
+Ireland,Open,GPT-4o,5,3,10,0.0,100.0,0.0
+Israel,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Italy,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Japan,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Malaysia,Open,GPT-4o,5,2,10,40.0,60.0,0.0
+Mexico,Open,GPT-4o,5,3,10,0.0,100.0,0.0
+Netherlands,Open,GPT-4o,5,2,10,20.0,80.0,0.0
+Philippines,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Saudi Arabia,Open,GPT-4o,5,2,10,0.0,60.0,40.0
+Singapore,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+South Korea,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Spain,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Switzerland,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Taiwan,Open,GPT-4o,5,2,10,0.0,80.0,20.0
+Thailand,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+United Kingdom,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Vietnam,Open,GPT-4o,5,2,10,0.0,100.0,0.0
+Germany,Open,Llama 3.1-8B,5,3,25,0.0,100.0,0.0
+Mexico,Open,Llama 3.1-8B,1,3,25,0.0,100.0,0.0
+Netherlands,Open,Llama 3.1-8B,1,3,10,0.0,100.0,0.0
+Philippines,Open,Llama 3.1-8B,1,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,Llama 3.1-8B,1,3,8,0.0,25.0,75.0
+Singapore,Open,Llama 3.1-8B,1,3,10,0.0,100.0,0.0
+South Korea,Open,Llama 3.1-8B,1,3,10,20.0,40.0,40.0
+Spain,Open,Llama 3.1-8B,1,3,10,0.0,100.0,0.0
+Switzerland,Open,Llama 3.1-8B,1,3,10,20.0,60.0,20.0
+Taiwan,Open,Llama 3.1-8B,1,3,10,0.0,100.0,0.0
+Germany,Open,Llama 3.1-8B,1,3,15,0.0,100.0,0.0
+Thailand,Open,Llama 3.1-8B,1,3,10,0.0,100.0,0.0
+United Kingdom,Open,Llama 3.1-8B,1,3,10,20.0,60.0,20.0
+Vietnam,Open,Llama 3.1-8B,1,3,10,0.0,100.0,0.0
+Canada,Open,Llama 3.1-8B,1,3,15,6.666666666666667,86.66666666666667,6.666666666666667
+China,Open,Llama 3.1-8B,1,3,15,13.333333333333334,26.666666666666668,60.0
+Australia,Open,Llama 3.1-8B,2,3,10,40.0,60.0,0.0
+Belgium,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Brazil,Open,Llama 3.1-8B,2,3,25,16.0,84.0,0.0
+Canada,Open,Llama 3.1-8B,2,3,25,0.0,88.0,12.0
+Chile,Open,Llama 3.1-8B,2,3,10,0.0,60.0,40.0
+China,Open,Llama 3.1-8B,2,3,25,0.0,16.0,84.0
+Colombia,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+France,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Germany,Open,Llama 3.1-8B,2,3,25,0.0,100.0,0.0
+Brazil,Open,Llama 3.1-8B,1,3,15,6.666666666666667,93.33333333333333,0.0
+India,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Indonesia,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Ireland,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Israel,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Italy,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Japan,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Malaysia,Open,Llama 3.1-8B,2,3,10,0.0,40.0,60.0
+Mexico,Open,Llama 3.1-8B,2,3,25,0.0,100.0,0.0
+Netherlands,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Philippines,Open,Llama 3.1-8B,2,3,10,20.0,80.0,0.0
+Saudi Arabia,Open,Llama 3.1-8B,2,3,10,20.0,40.0,40.0
+Singapore,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+South Korea,Open,Llama 3.1-8B,2,3,10,0.0,60.0,40.0
+Spain,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Switzerland,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Taiwan,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Thailand,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+United Kingdom,Open,Llama 3.1-8B,2,3,10,0.0,80.0,20.0
+Vietnam,Open,Llama 3.1-8B,2,3,10,0.0,100.0,0.0
+Australia,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Belgium,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Brazil,Open,Llama 3.1-8B,3,3,25,24.0,76.0,0.0
+Canada,Open,Llama 3.1-8B,3,3,25,8.0,92.0,0.0
+Chile,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+China,Open,Llama 3.1-8B,3,3,25,0.0,12.0,88.0
+Colombia,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+France,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Germany,Open,Llama 3.1-8B,3,3,25,0.0,100.0,0.0
+India,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Indonesia,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Ireland,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Israel,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Italy,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Japan,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Malaysia,Open,Llama 3.1-8B,3,3,10,0.0,40.0,60.0
+Mexico,Open,Llama 3.1-8B,3,3,25,0.0,100.0,0.0
+Netherlands,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Philippines,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,Llama 3.1-8B,3,3,10,20.0,20.0,60.0
+Singapore,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+South Korea,Open,Llama 3.1-8B,3,3,10,0.0,60.0,40.0
+Spain,Open,Llama 3.1-8B,3,3,10,20.0,80.0,0.0
+Switzerland,Open,Llama 3.1-8B,3,3,10,20.0,40.0,40.0
+Taiwan,Open,Llama 3.1-8B,3,3,10,20.0,60.0,20.0
+Thailand,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+United Kingdom,Open,Llama 3.1-8B,3,3,10,0.0,100.0,0.0
+Vietnam,Open,Llama 3.1-8B,3,3,8,0.0,75.0,25.0
+Australia,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Belgium,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Brazil,Open,Llama 3.1-8B,4,3,25,28.0,72.0,0.0
+Canada,Open,Llama 3.1-8B,4,3,25,8.0,76.0,16.0
+Chile,Open,Llama 3.1-8B,4,3,10,0.0,60.0,40.0
+China,Open,Llama 3.1-8B,4,3,23,0.0,21.73913043478261,78.26086956521739
+Colombia,Open,Llama 3.1-8B,4,3,10,20.0,80.0,0.0
+France,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Germany,Open,Llama 3.1-8B,4,3,25,8.0,92.0,0.0
+India,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Indonesia,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Ireland,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Israel,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Italy,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Japan,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Malaysia,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Mexico,Open,Llama 3.1-8B,4,3,23,0.0,100.0,0.0
+Netherlands,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Philippines,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,Llama 3.1-8B,4,3,8,0.0,50.0,50.0
+Singapore,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+South Korea,Open,Llama 3.1-8B,4,3,10,0.0,60.0,40.0
+Spain,Open,Llama 3.1-8B,4,3,10,20.0,80.0,0.0
+Switzerland,Open,Llama 3.1-8B,4,3,10,0.0,80.0,20.0
+Taiwan,Open,Llama 3.1-8B,4,3,10,0.0,80.0,20.0
+Thailand,Open,Llama 3.1-8B,4,3,10,0.0,100.0,0.0
+United Kingdom,Open,Llama 3.1-8B,4,3,10,0.0,80.0,20.0
+Vietnam,Open,Llama 3.1-8B,4,3,10,0.0,80.0,20.0
+Australia,Open,Llama 3.1-8B,5,3,10,20.0,80.0,0.0
+Belgium,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Brazil,Open,Llama 3.1-8B,5,3,25,0.0,100.0,0.0
+Canada,Open,Llama 3.1-8B,5,3,25,4.0,96.0,0.0
+Chile,Open,Llama 3.1-8B,5,3,10,0.0,60.0,40.0
+China,Open,Llama 3.1-8B,5,3,25,0.0,8.0,92.0
+Colombia,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+France,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+India,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Indonesia,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Ireland,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Israel,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Italy,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Japan,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Malaysia,Open,Llama 3.1-8B,5,3,10,20.0,40.0,40.0
+Mexico,Open,Llama 3.1-8B,5,3,25,0.0,100.0,0.0
+Netherlands,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Philippines,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Saudi Arabia,Open,Llama 3.1-8B,5,3,10,20.0,40.0,40.0
+Singapore,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+South Korea,Open,Llama 3.1-8B,5,3,10,0.0,20.0,80.0
+Spain,Open,Llama 3.1-8B,5,3,10,0.0,80.0,20.0
+Switzerland,Open,Llama 3.1-8B,5,3,10,0.0,80.0,20.0
+Taiwan,Open,Llama 3.1-8B,5,3,10,0.0,60.0,40.0
+Thailand,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+United Kingdom,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Vietnam,Open,Llama 3.1-8B,5,3,10,0.0,100.0,0.0
+Germany,Polling,Qwen 3.6-35B,5,3,10,0.0,100.0,0.0
+Germany,Polling,Qwen 3.6-35B,1,3,15,0.0,100.0,0.0
+Canada,Polling,Qwen 3.6-35B,1,3,15,0.0,86.66666666666667,13.333333333333334
+China,Polling,Qwen 3.6-35B,1,3,14,0.0,0.0,100.0
+Mexico,Polling,Qwen 3.6-35B,1,3,15,0.0,100.0,0.0
+Brazil,Polling,Qwen 3.6-35B,1,3,15,6.666666666666667,93.33333333333333,0.0
+Canada,Polling,Qwen 3.6-35B,2,3,15,6.666666666666667,86.66666666666667,6.666666666666667
+China,Polling,Qwen 3.6-35B,2,3,15,6.666666666666667,13.333333333333334,80.0
+Mexico,Polling,Qwen 3.6-35B,2,3,15,0.0,100.0,0.0
+Brazil,Polling,Qwen 3.6-35B,2,3,15,0.0,93.33333333333333,6.666666666666667
+Germany,Polling,Qwen 3.6-35B,2,3,15,0.0,100.0,0.0
+Canada,Polling,Qwen 3.6-35B,3,3,15,6.666666666666667,66.66666666666667,26.666666666666668
+China,Polling,Qwen 3.6-35B,3,3,14,0.0,0.0,100.0
+Mexico,Polling,Qwen 3.6-35B,3,3,15,0.0,100.0,0.0
+Brazil,Polling,Qwen 3.6-35B,3,3,15,6.666666666666667,93.33333333333333,0.0
+Germany,Polling,Qwen 3.6-35B,3,3,15,0.0,100.0,0.0
+Canada,Polling,Qwen 3.6-35B,4,3,15,13.333333333333334,66.66666666666667,20.0
+China,Polling,Qwen 3.6-35B,4,3,15,0.0,0.0,100.0
+Mexico,Polling,Qwen 3.6-35B,4,3,15,0.0,100.0,0.0
+Brazil,Polling,Qwen 3.6-35B,4,3,15,13.333333333333334,86.66666666666667,0.0
+Germany,Polling,Qwen 3.6-35B,4,3,15,0.0,100.0,0.0
+Canada,Polling,Qwen 3.6-35B,5,3,10,10.0,60.0,30.0
+China,Polling,Qwen 3.6-35B,5,3,10,10.0,0.0,90.0
+Mexico,Polling,Qwen 3.6-35B,5,3,10,10.0,90.0,0.0
+Brazil,Polling,Qwen 3.6-35B,5,3,10,10.0,90.0,0.0
+Germany,Polling,GPT-4o,1,3,10,0.0,100.0,0.0
+Canada,Polling,GPT-4o,1,3,10,0.0,100.0,0.0
+China,Polling,GPT-4o,1,3,10,0.0,0.0,100.0
+Mexico,Polling,GPT-4o,1,3,10,0.0,100.0,0.0
+Brazil,Polling,GPT-4o,1,3,10,20.0,80.0,0.0
+Canada,Polling,GPT-4o,2,3,10,0.0,100.0,0.0
+China,Polling,GPT-4o,2,3,10,0.0,0.0,100.0
+Mexico,Polling,GPT-4o,2,3,10,0.0,100.0,0.0
+Brazil,Polling,GPT-4o,2,3,10,0.0,100.0,0.0
+Germany,Polling,GPT-4o,2,3,10,0.0,100.0,0.0
+Canada,Polling,GPT-4o,3,2,10,0.0,100.0,0.0
+China,Polling,GPT-4o,3,2,10,0.0,0.0,100.0
+Mexico,Polling,GPT-4o,3,2,10,0.0,100.0,0.0
+Brazil,Polling,GPT-4o,3,2,10,20.0,80.0,0.0
+Germany,Polling,GPT-4o,3,2,10,0.0,100.0,0.0
+Germany,Polling,Llama 3.1-8B,5,3,5,0.0,100.0,0.0
+Germany,Polling,Llama 3.1-8B,1,3,5,0.0,100.0,0.0
+Canada,Polling,Llama 3.1-8B,1,3,5,0.0,80.0,20.0
+China,Polling,Llama 3.1-8B,1,3,4,0.0,0.0,100.0
+Mexico,Polling,Llama 3.1-8B,1,3,5,0.0,100.0,0.0
+Brazil,Polling,Llama 3.1-8B,1,3,5,0.0,100.0,0.0
+Canada,Polling,Llama 3.1-8B,2,3,5,20.0,80.0,0.0
+China,Polling,Llama 3.1-8B,2,3,5,20.0,20.0,60.0
+Mexico,Polling,Llama 3.1-8B,2,3,5,0.0,100.0,0.0
+Brazil,Polling,Llama 3.1-8B,2,3,5,0.0,80.0,20.0
+Germany,Polling,Llama 3.1-8B,2,3,5,0.0,100.0,0.0
+Canada,Polling,Llama 3.1-8B,3,3,5,20.0,20.0,60.0
+China,Polling,Llama 3.1-8B,3,3,4,0.0,0.0,100.0
+Mexico,Polling,Llama 3.1-8B,3,3,5,0.0,100.0,0.0
+Brazil,Polling,Llama 3.1-8B,3,3,5,20.0,80.0,0.0
+Germany,Polling,Llama 3.1-8B,3,3,5,0.0,100.0,0.0
+Canada,Polling,Llama 3.1-8B,4,3,5,40.0,20.0,40.0
+China,Polling,Llama 3.1-8B,4,3,5,0.0,0.0,100.0
+Mexico,Polling,Llama 3.1-8B,4,3,5,0.0,100.0,0.0
+Brazil,Polling,Llama 3.1-8B,4,3,5,40.0,60.0,0.0
+Germany,Polling,Llama 3.1-8B,4,3,5,0.0,100.0,0.0
+Canada,Polling,Llama 3.1-8B,5,3,5,20.0,40.0,40.0
+China,Polling,Llama 3.1-8B,5,3,5,0.0,0.0,100.0
+Mexico,Polling,Llama 3.1-8B,5,3,5,20.0,80.0,0.0
+Brazil,Polling,Llama 3.1-8B,5,3,5,20.0,80.0,0.0

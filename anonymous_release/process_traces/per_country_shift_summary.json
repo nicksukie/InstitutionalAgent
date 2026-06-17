@@ -1,0 +1,170 @@
+{
+  "Australia": {
+    "govt_only_shift_pct": 53.3,
+    "open_shift_pct": 23.3,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Belgium": {
+    "govt_only_shift_pct": 68.9,
+    "open_shift_pct": 5.0,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Brazil": {
+    "govt_only_shift_pct": 73.3,
+    "open_shift_pct": 27.4,
+    "govt_n": 120,
+    "open_n": 135
+  },
+  "Canada": {
+    "govt_only_shift_pct": 70.0,
+    "open_shift_pct": 30.4,
+    "govt_n": 120,
+    "open_n": 135
+  },
+  "Chile": {
+    "govt_only_shift_pct": 57.8,
+    "open_shift_pct": 41.7,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "China": {
+    "govt_only_shift_pct": 72.5,
+    "open_shift_pct": 30.4,
+    "govt_n": 120,
+    "open_n": 135
+  },
+  "Colombia": {
+    "govt_only_shift_pct": 64.4,
+    "open_shift_pct": 10.0,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "France": {
+    "govt_only_shift_pct": 60.0,
+    "open_shift_pct": 5.0,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Germany": {
+    "govt_only_shift_pct": 65.8,
+    "open_shift_pct": 2.2,
+    "govt_n": 120,
+    "open_n": 135
+  },
+  "India": {
+    "govt_only_shift_pct": 68.9,
+    "open_shift_pct": 1.7,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Indonesia": {
+    "govt_only_shift_pct": 71.1,
+    "open_shift_pct": 10.0,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Ireland": {
+    "govt_only_shift_pct": 57.8,
+    "open_shift_pct": 8.3,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Israel": {
+    "govt_only_shift_pct": 71.1,
+    "open_shift_pct": 10.0,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Italy": {
+    "govt_only_shift_pct": 55.6,
+    "open_shift_pct": 6.7,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Japan": {
+    "govt_only_shift_pct": 55.6,
+    "open_shift_pct": 0.0,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Malaysia": {
+    "govt_only_shift_pct": 44.4,
+    "open_shift_pct": 50.8,
+    "govt_n": 45,
+    "open_n": 59
+  },
+  "Mexico": {
+    "govt_only_shift_pct": 65.8,
+    "open_shift_pct": 5.9,
+    "govt_n": 120,
+    "open_n": 135
+  },
+  "Netherlands": {
+    "govt_only_shift_pct": 60.0,
+    "open_shift_pct": 8.3,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Philippines": {
+    "govt_only_shift_pct": 51.1,
+    "open_shift_pct": 3.3,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Saudi Arabia": {
+    "govt_only_shift_pct": 64.4,
+    "open_shift_pct": 58.3,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Singapore": {
+    "govt_only_shift_pct": 60.0,
+    "open_shift_pct": 0.0,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "South Korea": {
+    "govt_only_shift_pct": 73.3,
+    "open_shift_pct": 41.7,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Spain": {
+    "govt_only_shift_pct": 48.9,
+    "open_shift_pct": 16.7,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Switzerland": {
+    "govt_only_shift_pct": 68.9,
+    "open_shift_pct": 26.7,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Taiwan": {
+    "govt_only_shift_pct": 82.2,
+    "open_shift_pct": 36.7,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Thailand": {
+    "govt_only_shift_pct": 60.0,
+    "open_shift_pct": 1.7,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "United Kingdom": {
+    "govt_only_shift_pct": 68.9,
+    "open_shift_pct": 40.0,
+    "govt_n": 45,
+    "open_n": 60
+  },
+  "Vietnam": {
+    "govt_only_shift_pct": 53.3,
+    "open_shift_pct": 23.3,
+    "govt_n": 45,
+    "open_n": 60
+  }
+}
